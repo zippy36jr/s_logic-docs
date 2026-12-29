@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S&amp;Script, the language - S&amp;Logic docs</title>
+<meta name="description" content="A programming language made for building: move props, draw on screens, make holograms, and wait without timers.">
+<meta property="og:title" content="S&amp;Script, the language - S&amp;Logic docs"><meta property="og:description" content="A programming language made for building: move props, draw on screens, make holograms, and wait without timers."><meta property="og:image" content="https://zippy36jr.github.io/s_logic-docs/img/preview.jpg"><meta property="og:url" content="https://zippy36jr.github.io/s_logic-docs/script.html">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t } catch {}</script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+<button class="icon" id="menu" type="button" aria-expanded="false" aria-controls="side">Menu</button>
+<a class="brand" href="index.html">S<b>&amp;</b>Logic<span>docs</span></a>
+<div class="find" role="search"><input id="find" type="search" placeholder="Search parts, functions and guides" aria-label="Search parts, functions and guides" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found"><kbd>/</kbd><div class="found" id="found" role="listbox" hidden></div></div>
+<button class="icon" id="theme" type="button">Light</button>
+</header>
+<div class="wrap toc">
+<nav class="side" id="side" aria-label="All pages"><p>Start</p><a href="index.html">Overview</a><a href="start.html">Getting started</a><a href="wiring.html">Wiring</a><a href="faq.html">Questions and fixes</a><p>Build guides</p><a href="build-first-light.html">A lamp with a switch</a><a href="build-porch-light.html">A light that greets people</a><a href="build-scoreboard.html">A scoreboard</a><a href="build-traffic-light.html">A traffic light</a><a href="build-code-lock.html">A door with a code</a><a href="build-hover-platform.html">A hovering platform</a><a href="build-car.html">A car you can drive</a><p>S&amp;Script</p><a href="script.html" aria-current=page>The language</a><a href="editor.html">The code editor</a><a href="examples.html">Examples</a><a href="functions.html">All functions</a><a href="addons.html">Add your own functions</a><a href="wiremod.html">Coming from Wiremod</a><p>Gadgets</p><a href="gadgets.html">All gadgets<i>106</i></a><a href="gadgets-inputs.html">Inputs<i>12</i></a><a href="gadgets-sensors.html">Sensors<i>21</i></a><a href="gadgets-outputs.html">Outputs<i>20</i></a><a href="gadgets-motion.html">Motion<i>22</i></a><a href="gadgets-screens.html">Screens<i>19</i></a><a href="gadgets-data.html">Data<i>11</i></a><a href="gadgets-code.html">Code<i>1</i></a><p>Chips</p><a href="chips.html">All chips<i>225</i></a><a href="chips-logic.html">Logic<i>14</i></a><a href="chips-compare.html">Compare<i>9</i></a><a href="chips-math.html">Math<i>26</i></a><a href="chips-angles.html">Angles<i>10</i></a><a href="chips-memory.html">Memory<i>12</i></a><a href="chips-choose.html">Choose<i>5</i></a><a href="chips-bits.html">Bits<i>7</i></a><a href="chips-time.html">Time<i>15</i></a><a href="chips-random.html">Random<i>2</i></a><a href="chips-vectors.html">Vectors<i>9</i></a><a href="chips-text.html">Text<i>18</i></a><a href="chips-any.html">Any<i>9</i></a><a href="chips-vector-wires.html">Vector Wires<i>26</i></a><a href="chips-angle-wires.html">Angle Wires<i>12</i></a><a href="chips-lists.html">Lists<i>9</i></a><a href="chips-entities.html">Entities<i>27</i></a><a href="chips-search.html">Search<i>8</i></a><a href="chips-more-math.html">More Math<i>7</i></a></nav>
+<main id="main">
+<h1>S&amp;Script, the language</h1>
+<p class="lead">A programming language made for building: move props, draw on screens, make holograms, and wait without timers.</p>
+<p>S&amp;Script is the programming language of S&amp;Logic. You write a small program, put it in an S&amp;Script Chip, and it can do sums, move props, draw on screens, make holograms, listen to chat and wire itself to anything else.</p>
+<figure><img src="img/script.webp" alt="A radar and holograms, drawn by one program" width="1600" height="900" loading="lazy"></figure>
+<p>It does what Garry's Mod's Expression 2 does, without being a copy: mistakes are found while you type, code can simply <code>wait</code>, and functions can be passed around.</p>
+<h2 id="start">Start<a class="link" href="#start" aria-label="Link to this part">#</a></h2>
+<ol><li>Pick <strong>S&amp;Script Chip</strong> in the Tools tab under S&amp;Logic, choose an example, and click a prop.</li><li>Right click the chip to open its code. Ctrl+Enter sends your changes to it.</li><li>Its inputs and outputs show up under their own names in the Wire Tool.</li></ol>
+<p>What the chip prints shows on the left of your screen. A red light means a mistake: look at the chip to read it.</p>
+<pre><button class="icon copy" type="button">Copy</button><code><span class="t-k">chip</span> <span class="t-s">&quot;Average&quot;</span>
+
+<span class="t-k">in</span> A, B
+<span class="t-k">out</span> Average
+
+<span class="t-k">on</span> input {
+	Average = (A + B) / <span class="t-n">2</span>
+}</code></pre>
+<h2 id="the-language-in-one-page">The language in one page<a class="link" href="#the-language-in-one-page" aria-label="Link to this part">#</a></h2>
+<pre><button class="icon copy" type="button">Copy</button><code><span class="t-c">// a note            /* a longer note */</span>
+<span class="t-k">in</span> Speed, Target: vec, Name: text = <span class="t-s">&quot;none&quot;</span>     <span class="t-c">// inputs: a number unless you say otherwise</span>
+<span class="t-k">out</span> Power, Status: text                        <span class="t-c">// outputs</span>
+<span class="t-k">keep</span> score = <span class="t-n">0</span>       <span class="t-c">// saved with the chip, in copies and saves</span>
+<span class="t-k">let</span> x = <span class="t-n">5</span>            <span class="t-c">// a variable. Its kind follows from its value, or: let x: any</span>
+<span class="t-k">const</span> MAX = <span class="t-n">100</span>      <span class="t-c">// never changes</span>
+
+x += <span class="t-n">2</span>   x++   <span class="t-n">2</span> ^ <span class="t-n">3</span>   <span class="t-n">7</span> % <span class="t-n">3</span>   a <span class="t-k">and</span> b   a <span class="t-k">or</span> b   <span class="t-k">not</span> a   x &gt; <span class="t-n">3</span> ? <span class="t-s">&quot;big&quot;</span> : <span class="t-s">&quot;small&quot;</span>   name ?? <span class="t-s">&quot;nobody&quot;</span>
+<span class="t-s">&quot;text with {x} and {x * 2} in it&quot;</span>        <span class="t-s">`text as it is, { } too`</span>
+[<span class="t-n">1</span>, <span class="t-n">2</span>, <span class="t-n">3</span>]   list[<span class="t-n">1</span>]                      <span class="t-c">// lists start at 1</span>
+{speed: <span class="t-n">5</span>, <span class="t-s">&quot;two words&quot;</span>: <span class="t-n">1</span>}   map.speed   map[<span class="t-s">&quot;two words&quot;</span>]
+
+<span class="t-k">if</span> x &gt; <span class="t-n">3</span> { } <span class="t-k">else</span> <span class="t-k">if</span> x &gt; <span class="t-n">1</span> { } <span class="t-k">else</span> { }
+<span class="t-k">while</span> x &lt; <span class="t-n">10</span> { }
+<span class="t-k">for</span> i = <span class="t-n">1</span> <span class="t-k">to</span> <span class="t-n">10</span> <span class="t-k">step</span> <span class="t-n">2</span> { }
+<span class="t-k">for</span> item <span class="t-k">in</span> list { }        <span class="t-k">for</span> key, value <span class="t-k">in</span> map { }
+<span class="t-k">switch</span> x { <span class="t-k">case</span> <span class="t-n">1</span>, <span class="t-n">2</span> { } <span class="t-k">case</span> <span class="t-n">3</span> { } <span class="t-k">default</span> { } }
+<span class="t-k">break</span>   <span class="t-k">continue</span>   <span class="t-k">return</span> x
+<span class="t-k">try</span> { <span class="t-f">risky</span>() } <span class="t-k">catch</span> why { <span class="t-f">print</span>(why) }      <span class="t-k">throw</span> <span class="t-s">&quot;No target&quot;</span>
+
+<span class="t-k">fn</span> <span class="t-f">area</span>(w: number, h = <span class="t-n">1</span>) -&gt; number { <span class="t-k">return</span> w * h }
+<span class="t-k">fn</span> vec.<span class="t-f">up2</span>() -&gt; vec { <span class="t-k">return</span> self + <span class="t-f">vec</span>(<span class="t-n">0</span>, <span class="t-n">0</span>, <span class="t-n">2</span>) }        <span class="t-c">// a function on a value: v.up2()</span>
+<span class="t-k">let</span> double = <span class="t-k">fn</span>(n) =&gt; n * <span class="t-n">2</span></code></pre>
+<h3 id="kinds-of-values">Kinds of values<a class="link" href="#kinds-of-values" aria-label="Link to this part">#</a></h3>
+<p>number, text, vec, vec2, vec4, angle, quat, color, entity, list, map, matrix, complex, hit, shape, fn, any. There's no separate kind for true and false: they're 1 and 0.</p>
+<h2 id="when-code-runs">When code runs<a class="link" href="#when-code-runs" aria-label="Link to this part">#</a></h2>
+<pre><button class="icon copy" type="button">Copy</button><code><span class="t-k">on</span> start { }                 <span class="t-c">// the code outside any block runs just before this</span>
+<span class="t-k">on</span> tick { }                  <span class="t-c">// 50 times a second</span>
+<span class="t-k">on</span> input { }                 <span class="t-c">// when something comes in. on input Speed { } hears one</span>
+<span class="t-k">on</span> <span class="t-f">chat</span>(who, text) { }
+<span class="t-k">on</span> <span class="t-k">use</span>(who) { }              <span class="t-c">// and more: the editor lists them all</span>
+<span class="t-k">every</span> <span class="t-n">0.5</span> { }
+<span class="t-k">after</span> <span class="t-n">2</span> { }                  <span class="t-c">// later, while the code below goes on</span>
+<span class="t-k">wait</span> <span class="t-n">2</span>                       <span class="t-c">// pauses right here</span>
+<span class="t-k">wait</span> <span class="t-k">until</span> Speed &gt; <span class="t-n">5</span></code></pre>
+<h2 id="rules-and-limits">Rules and limits<a class="link" href="#rules-and-limits" aria-label="Link to this part">#</a></h2>
+<p><strong>Your own things only.</strong> A chip can look at everything, but only change what its owner may change. Other players can never be moved or changed.</p>
+<p><strong>Who can read your code.</strong> Players can open it only if they may change the chip, or if you turn on <em>Anyone Can Read The Code</em>. Don't put passwords in it, though: the game sends it along to everybody's computer.</p>
+<h3 id="how-much-it-may-do">How much it may do<a class="link" href="#how-much-it-may-do" aria-label="Link to this part">#</a></h3>
+<p>Each step of the code costs about half a microsecond. A chip may spend about 4,000 steps a tick on average, and up to 100,000 at once. <code>load</code> tells you how close you are, from 0 to 100. Put a <code>wait</code> in long loops, and prefer one function that does a lot (<code>list.sum</code>) over a loop that does a little.</p>
+<h3 id="more-than-one-file">More than one file<a class="link" href="#more-than-one-file" aria-label="Link to this part">#</a></h3>
+<p><code>use &quot;name&quot;</code> loads another file of yours, or a library from an addon.</p>
+<h2 id="all-functions">All functions<a class="link" href="#all-functions" aria-label="Link to this part">#</a></h2>
+<p>They're in the editor, in the panel on the right, where you can search. The same list is on <a href="functions.html">All functions</a>.</p>
+<h2 id="add-your-own">Add your own<a class="link" href="#add-your-own" aria-label="Link to this part">#</a></h2>
+<p>Other Workshop addons can add functions, events and kinds: see <a href="addons.html">Add your own functions</a>.</p>
+<nav class="next" aria-label="Pages before and after"><a href="build-car.html">← A car you can drive</a><a href="editor.html">The code editor →</a></nav>
+<footer>S&amp;Logic is an addon for s&amp;box Sandbox. It's original work, inspired by Wiremod for Garry's Mod and not connected to it.</footer>
+</main>
+<nav class="on-page" aria-label="On this page"><b>On this page</b><a href=#start>Start</a><a href=#the-language-in-one-page>The language in one page</a><a href=#when-code-runs>When code runs</a><a href=#rules-and-limits>Rules and limits</a><a href=#all-functions>All functions</a><a href=#add-your-own>Add your own</a></nav>
+</div>
+</body>
+</html>

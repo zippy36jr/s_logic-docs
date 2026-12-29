@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Add your own functions - S&amp;Logic docs</title>
+<meta name="description" content="Any Workshop addon can give S&amp;Script new functions, events and libraries, with one small file.">
+<meta property="og:title" content="Add your own functions - S&amp;Logic docs"><meta property="og:description" content="Any Workshop addon can give S&amp;Script new functions, events and libraries, with one small file."><meta property="og:image" content="https://zippy36jr.github.io/s_logic-docs/img/preview.jpg"><meta property="og:url" content="https://zippy36jr.github.io/s_logic-docs/addons.html">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t } catch {}</script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+<button class="icon" id="menu" type="button" aria-expanded="false" aria-controls="side">Menu</button>
+<a class="brand" href="index.html">S<b>&amp;</b>Logic<span>docs</span></a>
+<div class="find" role="search"><input id="find" type="search" placeholder="Search parts, functions and guides" aria-label="Search parts, functions and guides" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found"><kbd>/</kbd><div class="found" id="found" role="listbox" hidden></div></div>
+<button class="icon" id="theme" type="button">Light</button>
+</header>
+<div class="wrap toc">
+<nav class="side" id="side" aria-label="All pages"><p>Start</p><a href="index.html">Overview</a><a href="start.html">Getting started</a><a href="wiring.html">Wiring</a><a href="faq.html">Questions and fixes</a><p>Build guides</p><a href="build-first-light.html">A lamp with a switch</a><a href="build-porch-light.html">A light that greets people</a><a href="build-scoreboard.html">A scoreboard</a><a href="build-traffic-light.html">A traffic light</a><a href="build-code-lock.html">A door with a code</a><a href="build-hover-platform.html">A hovering platform</a><a href="build-car.html">A car you can drive</a><p>S&amp;Script</p><a href="script.html">The language</a><a href="editor.html">The code editor</a><a href="examples.html">Examples</a><a href="functions.html">All functions</a><a href="addons.html" aria-current=page>Add your own functions</a><a href="wiremod.html">Coming from Wiremod</a><p>Gadgets</p><a href="gadgets.html">All gadgets<i>106</i></a><a href="gadgets-inputs.html">Inputs<i>12</i></a><a href="gadgets-sensors.html">Sensors<i>21</i></a><a href="gadgets-outputs.html">Outputs<i>20</i></a><a href="gadgets-motion.html">Motion<i>22</i></a><a href="gadgets-screens.html">Screens<i>19</i></a><a href="gadgets-data.html">Data<i>11</i></a><a href="gadgets-code.html">Code<i>1</i></a><p>Chips</p><a href="chips.html">All chips<i>225</i></a><a href="chips-logic.html">Logic<i>14</i></a><a href="chips-compare.html">Compare<i>9</i></a><a href="chips-math.html">Math<i>26</i></a><a href="chips-angles.html">Angles<i>10</i></a><a href="chips-memory.html">Memory<i>12</i></a><a href="chips-choose.html">Choose<i>5</i></a><a href="chips-bits.html">Bits<i>7</i></a><a href="chips-time.html">Time<i>15</i></a><a href="chips-random.html">Random<i>2</i></a><a href="chips-vectors.html">Vectors<i>9</i></a><a href="chips-text.html">Text<i>18</i></a><a href="chips-any.html">Any<i>9</i></a><a href="chips-vector-wires.html">Vector Wires<i>26</i></a><a href="chips-angle-wires.html">Angle Wires<i>12</i></a><a href="chips-lists.html">Lists<i>9</i></a><a href="chips-entities.html">Entities<i>27</i></a><a href="chips-search.html">Search<i>8</i></a><a href="chips-more-math.html">More Math<i>7</i></a></nav>
+<main id="main">
+<h1>Add your own functions</h1>
+<p class="lead">Any Workshop addon can give S&amp;Script new functions, events and libraries, with one small file.</p>
+<p>S&amp;Script is S&amp;Logic's programming language. Any Workshop addon can add functions, events, kinds of values and libraries to it. S&amp;Logic finds them by itself when both addons are on: there's nothing to register. Your functions show up in the code editor with completion, help and error checking, just like the built-in ones.</p>
+<h2 id="in-five-minutes">In five minutes<a class="link" href="#in-five-minutes" aria-label="Link to this part">#</a></h2>
+<ol><li>Download <a href="https://github.com/zippy36jr/s_logic-docs/tree/main/example-addon/my_script_pack">the example addon</a> and copy its folder to where you keep your projects.</li><li>Rename it: the folder, the <code>.sbproj</code> (its <code>Title</code> and <code>Ident</code>), the folder in <code>Assets</code>, the <code>.csx</code> file, and the class in it. Every addon's scripts share one space, so start your class names with something of your own.</li><li>Run <code>.\link_slogic.ps1 on &quot;C:\path\to\s_logic&quot;</code> so the editor sees S&amp;Logic too, and open your project.</li><li>Change <code>Add</code>. Every function is one line:<pre><button class="icon copy" type="button">Copy</button><code>w.<span class="t-f">F</span>( <span class="t-s">&quot;triple(x: number) -&gt; number&quot;</span>, <span class="t-s">&quot;Three times a number&quot;</span>, ( m, a ) =&gt; (<span class="t-k">double</span>)a[<span class="t-n">0</span>] * <span class="t-n">3d</span> );</code></pre></li><li>Play, place an S&amp;Script Chip, and try it: <code>print(triple(5))</code>.</li><li>Before publishing: <code>.\link_slogic.ps1 off</code>. On the Workshop page, add S&amp;Logic under <em>Required items</em>.</li></ol>
+<p>If you only want to share code written in S&amp;Script, you need no C# beyond step 4: use <code>w.Library( &quot;name&quot;, &quot;what it&#x27;s for&quot;, &quot;&quot;&quot; code &quot;&quot;&quot; )</code>. Players write <code>use &quot;name&quot;</code>.</p>
+<p><strong>You need S&amp;Logic's own files for step 3</strong>, so the editor knows what <code>SlScriptPack</code> is. How to get them will be written here with the first Workshop release.</p>
+<h2 id="how-a-function-is-written">How a function is written<a class="link" href="#how-a-function-is-written" aria-label="Link to this part">#</a></h2>
+<p><code>&quot;name(value: kind, other?: kind, ...rest: kind) -&gt; kind&quot;</code></p>
+<ul><li><code>other?</code> can be left out. It's <code>null</code> then.</li><li><code>...rest</code> takes any number of values.</li><li><code>kind.name(...)</code> works on a value: <code>entity.jump(speed: number)</code> is used as <code>e.jump(100)</code>.</li><li>Without <code>( )</code> it reads like a part of the value: <code>entity.big -&gt; number</code> is <code>e.big</code>.</li><li><code>kind.name=(value: kind)</code> lets players change it: <code>e.big = 1</code>. For kinds that are copied, such as vec, give the changed copy back.</li><li>The same name may exist more than once for other kinds. You can't replace a function that's already there.</li></ul>
+<div class="scroll"><table><thead><tr><th scope="col">Kind</th><th scope="col">In C#</th><th scope="col">Kind</th><th scope="col">In C#</th></tr></thead><tbody><tr><td><code>number</code></td><td><code>double</code>, always</td><td><code>entity</code></td><td><code>GameObject</code></td></tr><tr><td><code>text</code></td><td><code>string</code></td><td><code>list</code></td><td><code>List&lt;object&gt;</code></td></tr><tr><td><code>vec</code>, <code>vec2</code>, <code>vec4</code></td><td><code>Vector3</code>, <code>Vector2</code>, <code>Vector4</code></td><td><code>map</code></td><td><code>SlTable</code> (<code>.Map</code>)</td></tr><tr><td><code>angle</code>, <code>quat</code></td><td><code>Angles</code>, <code>Rotation</code></td><td><code>fn</code></td><td>call it with <code>m.Call( a[0], value )</code></td></tr><tr><td><code>color</code></td><td><code>Color</code>, 0 to 1</td><td><code>any</code></td><td>any of these, or null</td></tr></tbody></table></div>
+<p><strong>Numbers must go out as <code>double</code>.</strong> <code>return 1;</code> is an int and breaks things: write <code>1d</code>.</p>
+<h2 id="tools-for-your-functions">Tools for your functions<a class="link" href="#tools-for-your-functions" aria-label="Link to this part">#</a></h2>
+<div class="scroll"><table><thead><tr><th scope="col">What</th><th scope="col">How</th></tr></thead><tbody><tr><td>The entity, or a clear error</td><td><code>SlWorld.Need( a[0] )</code></td></tr><tr><td>The entity, only if this chip's owner may change it</td><td><code>SlWorld.Mine( m, a[0] )</code>. Use it for everything that changes something</td></tr><tr><td>An error for the player</td><td><code>throw new Exception( &quot;No target&quot; )</code>. It shows with the line of their code</td></tr><tr><td>Not too often</td><td><code>SlWorld.Limit( m, &quot;my thing&quot;, 10 )</code>: at most 10 times a second per chip</td></tr><tr><td>Remember something per chip</td><td><code>m.Bag[&quot;mypack.key&quot;] = value</code></td></tr><tr><td>Clean up when the chip stops</td><td><code>w.OnClose( m =&gt; ... )</code></td></tr><tr><td>Tell one chip, or all of them</td><td><code>m.Chip.Hear( &quot;event&quot;, value )</code>, or <code>SlScriptLib.Fire( &quot;event&quot;, new object[] { value } )</code></td></tr><tr><td>How heavy it is</td><td>the last number of <code>w.F( ..., 50 )</code>. The usual is 3, a trace is 25. About half a microsecond each</td></tr></tbody></table></div>
+<p><code>m.Chip</code> is the chip (<code>Owner</code>, <code>GameObject</code>). Functions run on the host.</p>
+<h2 id="good-to-know">Good to know<a class="link" href="#good-to-know" aria-label="Link to this part">#</a></h2>
+<ul><li>s&amp;box scripts can't do everything C# can: no <code>params</code>, no <code>struct</code>, no static properties, no <code>System.Collections</code> without <code>.Generic</code>.</li><li>Inside the short <code>( m, a ) =&gt; ...</code> form, LINQ with a lambda on something your own method returned doesn't load. Put the work in a method of its own, as <code>Greet</code> does in the example.</li><li>If your pack throws while it's being added, S&amp;Logic skips it, writes a warning in the console, and everything else keeps working.</li><li>Players' saved chips use your names. Once published, don't rename or remove a function.</li></ul>
+<h2 id="the-whole-example">The whole example<a class="link" href="#the-whole-example" aria-label="Link to this part">#</a></h2>
+<pre><button class="icon copy" type="button">Copy</button><code><span class="t-k">using</span> System;
+<span class="t-k">using</span> System.Collections.Generic;
+<span class="t-k">using</span> System.Linq;
+<span class="t-k">using</span> Sandbox;
+
+<span class="t-c">//</span>
+<span class="t-c">// An example of a function pack for S&amp;Script, the programming language of S&amp;Logic.</span>
+<span class="t-c">// Copy this addon, give the class, the folder and the project a name of your own, and change what&#x27;s in Add.</span>
+<span class="t-c">//</span>
+
+<span class="t-k">public</span> <span class="t-k">sealed</span> <span class="t-k">class</span> MyScriptPack : SlScriptPack
+{
+	<span class="t-c">/// &lt;summary&gt;Players see this next to your functions in the editor.&lt;/summary&gt;</span>
+	<span class="t-k">public</span> <span class="t-k">override</span> <span class="t-k">string</span> Title =&gt; <span class="t-s">&quot;My S&amp;Script Pack&quot;</span>;
+
+	<span class="t-k">public</span> <span class="t-k">override</span> <span class="t-k">void</span> <span class="t-f">Add</span>( SlWords w )
+	{
+		w.Group = <span class="t-s">&quot;My functions&quot;</span>;
+
+		<span class="t-c">// 1. A function: how it&#x27;s written, what it does, and what to do.</span>
+		<span class="t-c">//    m is the chip that runs it, a holds the values. Numbers come in and go out as double.</span>
+		w.<span class="t-f">F</span>( <span class="t-s">&quot;triple(x: number) -&gt; number&quot;</span>, <span class="t-s">&quot;Three times a number&quot;</span>, ( m, a ) =&gt; (<span class="t-k">double</span>)a[<span class="t-n">0</span>] * <span class="t-n">3d</span> );
+
+		<span class="t-c">// 2. Values that can be left out have a ? and are null then.</span>
+		w.<span class="t-f">F</span>( <span class="t-s">&quot;greet(name: text, times?: number) -&gt; text&quot;</span>, <span class="t-s">&quot;Says hello&quot;</span>, ( m, a ) =&gt; <span class="t-f">Greet</span>( (<span class="t-k">string</span>)a[<span class="t-n">0</span>], a[<span class="t-n">1</span>] is <span class="t-k">null</span> ? <span class="t-n">1</span> : (<span class="t-k">int</span>)(<span class="t-k">double</span>)a[<span class="t-n">1</span>] ) );
+
+		<span class="t-c">// 3. Something you can ask a value: e.heightAbove(5). Without ( ) it reads like a part of it: e.big</span>
+		w.<span class="t-f">F</span>( <span class="t-s">&quot;entity.big -&gt; number&quot;</span>, <span class="t-s">&quot;1 for things over 100 inches&quot;</span>, ( m, a ) =&gt; SlWorld.<span class="t-f">Need</span>( a[<span class="t-n">0</span>] ).<span class="t-f">GetBounds</span>().Size.Length &gt; 100f ? <span class="t-n">1d</span> : <span class="t-n">0d</span> );
+
+		<span class="t-c">// 4. Changing something: always go through SlWorld.Mine, so nobody can touch what isn&#x27;t theirs.</span>
+		w.<span class="t-f">F</span>( <span class="t-s">&quot;entity.jump(speed: number)&quot;</span>, <span class="t-s">&quot;Throws something of yours up&quot;</span>, ( m, a ) =&gt; <span class="t-f">Jump</span>( m, a[<span class="t-n">0</span>], (<span class="t-k">double</span>)a[<span class="t-n">1</span>] ) );
+
+		<span class="t-c">// 5. A function that takes a function.</span>
+		w.<span class="t-f">F</span>( <span class="t-s">&quot;twice(do: fn)&quot;</span>, <span class="t-s">&quot;Calls a function two times&quot;</span>, ( m, a ) =&gt; { m.<span class="t-f">Call</span>( a[<span class="t-n">0</span>], <span class="t-n">1d</span> ); m.<span class="t-f">Call</span>( a[<span class="t-n">0</span>], <span class="t-n">2d</span> ); <span class="t-k">return</span> <span class="t-k">null</span>; } );
+
+		<span class="t-c">// 6. An event. Fire it from your own code with: SlScriptLib.Fire( &quot;fanfare&quot;, new object[] { &quot;text&quot; } );</span>
+		w.<span class="t-f">Event</span>( <span class="t-s">&quot;fanfare(words: text)&quot;</span>, <span class="t-s">&quot;When somebody calls fanfare()&quot;</span> );
+		w.<span class="t-f">F</span>( <span class="t-s">&quot;fanfare(words: text)&quot;</span>, <span class="t-s">&quot;Makes every chip hear `on fanfare`&quot;</span>, ( m, a ) =&gt; { SlWorld.<span class="t-f">Limit</span>( m, <span class="t-s">&quot;fanfare&quot;</span>, <span class="t-n">5</span> ); SlScriptLib.<span class="t-f">Fire</span>( <span class="t-s">&quot;fanfare&quot;</span>, <span class="t-k">new</span> <span class="t-k">object</span>[] { a[<span class="t-n">0</span>] } ); <span class="t-k">return</span> <span class="t-k">null</span>; } );
+
+		<span class="t-c">// 7. A new kind of value, with a sign that works on it.</span>
+		w.<span class="t-f">Kind</span>( <span class="t-s">&quot;money&quot;</span>, <span class="t-s">&quot;money&quot;</span>, x =&gt; x is MyMoney, x =&gt; $<span class="t-s">&quot;${((MyMoney)x).Amount:0.00}&quot;</span> );
+		w.<span class="t-f">F</span>( <span class="t-s">&quot;money(amount: number) -&gt; money&quot;</span>, <span class="t-s">&quot;An amount of money&quot;</span>, ( m, a ) =&gt; <span class="t-k">new</span> MyMoney { Amount = (<span class="t-k">double</span>)a[<span class="t-n">0</span>] } );
+		w.<span class="t-f">F</span>( <span class="t-s">&quot;money.amount -&gt; number&quot;</span>, <span class="t-s">&quot;How much it is&quot;</span>, ( m, a ) =&gt; ((MyMoney)a[<span class="t-n">0</span>]).Amount );
+		w.<span class="t-f">Pair</span>( <span class="t-s">&quot;+&quot;</span>, <span class="t-s">&quot;money&quot;</span>, <span class="t-s">&quot;money&quot;</span>, <span class="t-s">&quot;money&quot;</span>, ( l, r ) =&gt; <span class="t-k">new</span> MyMoney { Amount = ((MyMoney)l).Amount + ((MyMoney)r).Amount } );
+
+		<span class="t-c">// 8. No C# needed: functions written in S&amp;Script itself. Players load them with: use &quot;shapes&quot;</span>
+		w.<span class="t-f">Library</span>( <span class="t-s">&quot;shapes&quot;</span>, <span class="t-s">&quot;Areas of simple shapes&quot;</span>, <span class="t-s">&quot;&quot;</span>&quot;
+fn <span class="t-f">circleArea</span>(radius: number) -&gt; number { <span class="t-k">return</span> PI * radius ^ <span class="t-n">2</span> }
+fn <span class="t-f">boxArea</span>(size: vec2) -&gt; number { <span class="t-k">return</span> size.x * size.y }
+<span class="t-s">&quot;&quot;</span>&quot; );
+
+		<span class="t-c">// 9. Clean up what your functions made for a chip.</span>
+		w.<span class="t-f">OnClose</span>( m =&gt; { } );
+	}
+
+	<span class="t-k">static</span> <span class="t-k">string</span> <span class="t-f">Greet</span>( <span class="t-k">string</span> name, <span class="t-k">int</span> times ) =&gt; <span class="t-k">string</span>.<span class="t-f">Concat</span>( Enumerable.<span class="t-f">Repeat</span>( $<span class="t-s">&quot;Hello {name}! &quot;</span>, Math.<span class="t-f">Clamp</span>( times, <span class="t-n">1</span>, <span class="t-n">10</span> ) ) ).<span class="t-f">Trim</span>();
+
+	<span class="t-k">static</span> <span class="t-k">object</span> <span class="t-f">Jump</span>( SlMachine m, <span class="t-k">object</span> what, <span class="t-k">double</span> speed )
+	{
+		var go = SlWorld.<span class="t-f">Mine</span>( m, what );
+		var body = SlLibThings.<span class="t-f">Body</span>( go );
+		if ( !body.<span class="t-f">IsValid</span>() ) throw <span class="t-k">new</span> <span class="t-f">Exception</span>( <span class="t-s">&quot;This can&#x27;t jump&quot;</span> );
+		body.Velocity += Vector3.Up * (float)Math.<span class="t-f">Clamp</span>( speed, <span class="t-n">0d</span>, <span class="t-n">2000d</span> );
+		<span class="t-k">return</span> <span class="t-k">null</span>;
+	}
+}
+
+<span class="t-k">public</span> <span class="t-k">sealed</span> <span class="t-k">class</span> MyMoney
+{
+	<span class="t-k">public</span> <span class="t-k">double</span> Amount;
+}</code></pre>
+<nav class="next" aria-label="Pages before and after"><a href="functions.html">← All functions</a><a href="wiremod.html">Coming from Wiremod →</a></nav>
+<footer>S&amp;Logic is an addon for s&amp;box Sandbox. It's original work, inspired by Wiremod for Garry's Mod and not connected to it.</footer>
+</main>
+<nav class="on-page" aria-label="On this page"><b>On this page</b><a href=#in-five-minutes>In five minutes</a><a href=#how-a-function-is-written>How a function is written</a><a href=#tools-for-your-functions>Tools for your functions</a><a href=#good-to-know>Good to know</a><a href=#the-whole-example>The whole example</a></nav>
+</div>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The code editor - S&amp;Logic docs</title>
+<meta name="description" content="Write S&amp;Script in the game, with mistakes marked while you type and every function explained.">
+<meta property="og:title" content="The code editor - S&amp;Logic docs"><meta property="og:description" content="Write S&amp;Script in the game, with mistakes marked while you type and every function explained."><meta property="og:image" content="https://zippy36jr.github.io/s_logic-docs/img/preview.jpg"><meta property="og:url" content="https://zippy36jr.github.io/s_logic-docs/editor.html">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t } catch {}</script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+<button class="icon" id="menu" type="button" aria-expanded="false" aria-controls="side">Menu</button>
+<a class="brand" href="index.html">S<b>&amp;</b>Logic<span>docs</span></a>
+<div class="find" role="search"><input id="find" type="search" placeholder="Search parts, functions and guides" aria-label="Search parts, functions and guides" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found"><kbd>/</kbd><div class="found" id="found" role="listbox" hidden></div></div>
+<button class="icon" id="theme" type="button">Light</button>
+</header>
+<div class="wrap toc">
+<nav class="side" id="side" aria-label="All pages"><p>Start</p><a href="index.html">Overview</a><a href="start.html">Getting started</a><a href="wiring.html">Wiring</a><a href="faq.html">Questions and fixes</a><p>Build guides</p><a href="build-first-light.html">A lamp with a switch</a><a href="build-porch-light.html">A light that greets people</a><a href="build-scoreboard.html">A scoreboard</a><a href="build-traffic-light.html">A traffic light</a><a href="build-code-lock.html">A door with a code</a><a href="build-hover-platform.html">A hovering platform</a><a href="build-car.html">A car you can drive</a><p>S&amp;Script</p><a href="script.html">The language</a><a href="editor.html" aria-current=page>The code editor</a><a href="examples.html">Examples</a><a href="functions.html">All functions</a><a href="addons.html">Add your own functions</a><a href="wiremod.html">Coming from Wiremod</a><p>Gadgets</p><a href="gadgets.html">All gadgets<i>106</i></a><a href="gadgets-inputs.html">Inputs<i>12</i></a><a href="gadgets-sensors.html">Sensors<i>21</i></a><a href="gadgets-outputs.html">Outputs<i>20</i></a><a href="gadgets-motion.html">Motion<i>22</i></a><a href="gadgets-screens.html">Screens<i>19</i></a><a href="gadgets-data.html">Data<i>11</i></a><a href="gadgets-code.html">Code<i>1</i></a><p>Chips</p><a href="chips.html">All chips<i>225</i></a><a href="chips-logic.html">Logic<i>14</i></a><a href="chips-compare.html">Compare<i>9</i></a><a href="chips-math.html">Math<i>26</i></a><a href="chips-angles.html">Angles<i>10</i></a><a href="chips-memory.html">Memory<i>12</i></a><a href="chips-choose.html">Choose<i>5</i></a><a href="chips-bits.html">Bits<i>7</i></a><a href="chips-time.html">Time<i>15</i></a><a href="chips-random.html">Random<i>2</i></a><a href="chips-vectors.html">Vectors<i>9</i></a><a href="chips-text.html">Text<i>18</i></a><a href="chips-any.html">Any<i>9</i></a><a href="chips-vector-wires.html">Vector Wires<i>26</i></a><a href="chips-angle-wires.html">Angle Wires<i>12</i></a><a href="chips-lists.html">Lists<i>9</i></a><a href="chips-entities.html">Entities<i>27</i></a><a href="chips-search.html">Search<i>8</i></a><a href="chips-more-math.html">More Math<i>7</i></a></nav>
+<main id="main">
+<h1>The code editor</h1>
+<p class="lead">Write S&amp;Script in the game, with mistakes marked while you type and every function explained.</p>
+<figure><img src="img/editor.webp" alt="The code editor" width="1600" height="900" loading="lazy"></figure>
+<p>Right click an S&amp;Script Chip with the <strong>S&amp;Script Chip</strong> tool to open its code. Right click anything else and the editor opens with your own files.</p>
+<ul><li><strong>On the left</strong> are your files and nine examples to start from.</li><li><strong>On the right</strong> is everything the language knows. Search it, click a function to read what it does, and double click to put it in your code.</li><li><strong>Below</strong> are the mistakes it found with their lines, and a second tab with what the chip prints.</li></ul>
+<p><strong>Send to Chip</strong> saves your file and puts the code in the chip you opened. Your files stay on your own computer.</p>
+<h2 id="keys">Keys<a class="link" href="#keys" aria-label="Link to this part">#</a></h2>
+<div class="scroll"><table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><td>Ctrl+Enter</td><td>Save, and send the code to the chip</td></tr><tr><td>Ctrl+S, Ctrl+Shift+S</td><td>Save, save under another name</td></tr><tr><td>Ctrl+Space</td><td>Show what you can write here</td></tr><tr><td>F8, Shift+F8</td><td>The next mistake, the one before</td></tr><tr><td>Ctrl+R</td><td>Start the chip again from the top</td></tr><tr><td>Ctrl+F or Ctrl+H</td><td>Find and replace</td></tr><tr><td>F3, Shift+F3</td><td>The next one found, the one before</td></tr><tr><td>Ctrl+G</td><td>Go to a line</td></tr><tr><td>Ctrl+N, Ctrl+W</td><td>New file, close this one</td></tr><tr><td>Ctrl+Tab</td><td>The next open file</td></tr><tr><td>Ctrl+Z, Ctrl+Y</td><td>Undo, redo</td></tr></tbody></table></div>
+<h2 id="lights-on-the-chip">Lights on the chip<a class="link" href="#lights-on-the-chip" aria-label="Link to this part">#</a></h2>
+<p>A red light means the program stopped with a mistake. Look at the chip to read what it is and on which line. What the chip prints shows on the left of your screen.</p>
+<nav class="next" aria-label="Pages before and after"><a href="script.html">← The language</a><a href="examples.html">Examples →</a></nav>
+<footer>S&amp;Logic is an addon for s&amp;box Sandbox. It's original work, inspired by Wiremod for Garry's Mod and not connected to it.</footer>
+</main>
+<nav class="on-page" aria-label="On this page"><b>On this page</b><a href=#keys>Keys</a><a href=#lights-on-the-chip>Lights on the chip</a></nav>
+</div>
+</body>
+</html>
