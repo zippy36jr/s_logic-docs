@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Without code: blocks - S&amp;Logic docs</title>
+<meta name="description" content="Build a program by snapping blocks together, as in Scratch. No typing, no brackets, no commas to forget.">
+<meta property="og:title" content="Without code: blocks - S&amp;Logic docs"><meta property="og:description" content="Build a program by snapping blocks together, as in Scratch. No typing, no brackets, no commas to forget."><meta property="og:image" content="https://zippy36jr.github.io/s_logic-docs/img/preview.jpg"><meta property="og:url" content="https://zippy36jr.github.io/s_logic-docs/blocks.html">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t } catch {}</script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+<button class="icon" id="menu" type="button" aria-expanded="false" aria-controls="side">Menu</button>
+<a class="brand" href="index.html">S<b>&amp;</b>Logic<span>docs</span></a>
+<div class="find" role="search"><input id="find" type="search" placeholder="Search parts, functions and guides" aria-label="Search parts, functions and guides" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found"><kbd>/</kbd><div class="found" id="found" role="listbox" hidden></div></div>
+<button class="icon" id="theme" type="button">Light</button>
+</header>
+<div class="wrap toc">
+<nav class="side" id="side" aria-label="All pages"><p>Start</p><a href="index.html">Overview</a><a href="start.html">Getting started</a><a href="wiring.html">Wiring</a><a href="screens.html">Screens on props</a><a href="admin.html">For server admins</a><a href="faq.html">Questions and fixes</a><p>Build guides</p><a href="build-first-light.html">A lamp with a switch</a><a href="build-porch-light.html">A light that greets people</a><a href="build-scoreboard.html">A scoreboard</a><a href="build-traffic-light.html">A traffic light</a><a href="build-code-lock.html">A door with a code</a><a href="build-hover-platform.html">A hovering platform</a><a href="build-car.html">A car you can drive</a><p>S&amp;Script</p><a href="script.html">The language</a><a href="blocks.html" aria-current=page>Without code: blocks</a><a href="editor.html">The code editor</a><a href="examples.html">Examples</a><a href="functions.html">All functions</a><a href="addons.html">Add your own functions</a><a href="wiremod.html">Coming from Wiremod</a><a href="e2-values.html">E2: values and text</a><a href="e2-world.html">E2: the world</a><p>Gadgets</p><a href="gadgets.html">All gadgets<i>106</i></a><a href="gadgets-inputs.html">Inputs<i>12</i></a><a href="gadgets-sensors.html">Sensors<i>21</i></a><a href="gadgets-outputs.html">Outputs<i>20</i></a><a href="gadgets-motion.html">Motion<i>22</i></a><a href="gadgets-screens.html">Screens<i>19</i></a><a href="gadgets-data.html">Data<i>11</i></a><a href="gadgets-code.html">Code<i>1</i></a><p>Chips</p><a href="chips.html">All chips<i>225</i></a><a href="chips-logic.html">Logic<i>14</i></a><a href="chips-compare.html">Compare<i>9</i></a><a href="chips-math.html">Math<i>26</i></a><a href="chips-angles.html">Angles<i>10</i></a><a href="chips-memory.html">Memory<i>12</i></a><a href="chips-choose.html">Choose<i>5</i></a><a href="chips-bits.html">Bits<i>7</i></a><a href="chips-time.html">Time<i>15</i></a><a href="chips-random.html">Random<i>2</i></a><a href="chips-vectors.html">Vectors<i>9</i></a><a href="chips-text.html">Text<i>18</i></a><a href="chips-any.html">Any<i>9</i></a><a href="chips-vector-wires.html">Vector Wires<i>26</i></a><a href="chips-angle-wires.html">Angle Wires<i>12</i></a><a href="chips-lists.html">Lists<i>9</i></a><a href="chips-entities.html">Entities<i>27</i></a><a href="chips-search.html">Search<i>8</i></a><a href="chips-more-math.html">More Math<i>7</i></a></nav>
+<main id="main">
+<h1>Without code: blocks</h1>
+<p class="lead">Build a program by snapping blocks together, as in Scratch. No typing, no brackets, no commas to forget.</p>
+<figure><img src="img/blocks.webp" alt="A fading door, built from blocks" width="1600" height="900" loading="lazy"></figure>
+<h2 id="your-first-program">Your first program<a class="link" href="#your-first-program" aria-label="Link to this part">#</a></h2>
+<ol><li>Place an <strong>S&amp;Script Chip</strong> on a prop and right-click it with the <strong>S&amp;Script Chip</strong> tool.</li><li>Press <strong>Blocks</strong> at the top of the editor.</li><li>Press <strong>Starters</strong> and pick <strong>Fading door</strong>.</li><li>Press <strong>Send to Chip</strong>. The chip now has an input called <strong>Button</strong>: wire a Button into it.</li></ol>
+<p>Each press opens or closes the door. Now change something: another sound, for example.</p>
+<h2 id="how-it-works">How it works<a class="link" href="#how-it-works" aria-label="Link to this part">#</a></h2>
+<ul><li><strong>The list on the left</strong> has all blocks, by subject. Drag one into your program. A white line shows where it will go.</li><li><strong>Blocks with a rounded top</strong> say when something happens: when an input changes, every second, when a player says something in chat. The blocks inside them run then.</li><li><strong>Round blocks</strong> are values, such as the position of a prop. Drop them into the holes of other blocks.</li><li><strong>White fields</strong> are for your own numbers and words. Click one and type.</li><li><strong>A small arrow</strong> opens a choice, such as + or -.</li><li><strong>To delete a block</strong>, drag it to the bin or back to the list. It takes the blocks below it along.</li><li><strong>Right-click a block</strong> to copy it, delete it, or write a note with it.</li><li>A block with a <strong>red edge</strong> has a mistake. Hold the mouse over it to read what's wrong.</li></ul>
+<p>Ctrl+Z takes back what you did.</p>
+<h2 id="every-function-is-a-block">Every function is a block<a class="link" href="#every-function-is-a-block" aria-label="Link to this part">#</a></h2>
+<p>The list shows the most useful blocks. The search box above it finds all the others: every function of S&amp;Script, and those that other addons bring along. They're shown under their own name with a hole for each value.</p>
+<h2 id="blocks-and-code-are-the-same-program">Blocks and code are the same program<a class="link" href="#blocks-and-code-are-the-same-program" aria-label="Link to this part">#</a></h2>
+<p>Press <strong>Blocks</strong> again to see your program as <a href="script.html">code</a>. Change something there and go back: your blocks have changed too. That makes it a good way to learn the language. You can also open any program written in S&amp;Script as blocks, including the nine <a href="examples.html">examples</a>.</p>
+<p>What has no block of its own is shown as a block with the code in it, so nothing gets lost.</p>
+<h2 id="the-starters">The starters<a class="link" href="#the-starters" aria-label="Link to this part">#</a></h2>
+<div class="scroll"><table><thead><tr><th scope="col">Starter</th><th scope="col">What it does</th><th scope="col">Wire to it</th></tr></thead><tbody><tr><td>Fading door</td><td>Opens and closes the prop it's on</td><td>A button</td></tr><tr><td>Hovering prop</td><td>Makes the prop float</td><td>A number for the height, if you want</td></tr><tr><td>Counter on a screen</td><td>Counts presses, and remembers them</td><td>A button and a Canvas Screen</td></tr><tr><td>Chat commands</td><td>Answers when you say !roll or !hello</td><td>Nothing</td></tr><tr><td>Orbiting holograms</td><td>Eight coloured balls fly around the chip</td><td>Nothing</td></tr></tbody></table></div>
+<nav class="next" aria-label="Pages before and after"><a href="script.html">← The language</a><a href="editor.html">The code editor →</a></nav>
+<footer>S&amp;Logic is an addon for s&amp;box Sandbox. It's original work, inspired by Wiremod for Garry's Mod and not connected to it.</footer>
+</main>
+<nav class="on-page" aria-label="On this page"><b>On this page</b><a href=#your-first-program>Your first program</a><a href=#how-it-works>How it works</a><a href=#every-function-is-a-block>Every function is a block</a><a href=#blocks-and-code-are-the-same-program>Blocks and code are the same program</a><a href=#the-starters>The starters</a></nav>
+</div>
+</body>
+</html>

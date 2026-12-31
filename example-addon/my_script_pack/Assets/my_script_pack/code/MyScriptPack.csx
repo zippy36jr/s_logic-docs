@@ -45,8 +45,8 @@ public sealed class MyScriptPack : SlScriptPack
 
 		// 8. No C# needed: functions written in S&Script itself. Players load them with: use "shapes"
 		w.Library( "shapes", "Areas of simple shapes", """
-fn circleArea(radius: number) -> number { return PI * radius ^ 2 }
-fn boxArea(size: vec2) -> number { return size.x * size.y }
+function circleArea(radius: number): number return PI * radius ^ 2 end
+function boxArea(size: vec2): number return size.x * size.y end
 """ );
 
 		// 9. Clean up what your functions created for a chip.
