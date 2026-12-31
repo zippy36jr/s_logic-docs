@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" data-root="../" data-page="f/chipsIn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>chipsIn - S&amp;Logic Wiki</title>
+<meta name="description" content="The chips a signal to this group would reach now">
+<meta property="og:site_name" content="S&amp;Logic Wiki"><meta property="og:title" content="chipsIn"><meta property="og:description" content="The chips a signal to this group would reach now"><meta property="og:image" content="https://slogic.dev/img/preview.jpg"><meta property="og:url" content="https://slogic.dev/f/chipsIn">
+<link rel="canonical" href="https://slogic.dev/f/chipsIn">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../site.css">
+<script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t } catch {}</script>
+<script src="../menu.js" defer></script>
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<aside class="side" id="side">
+<a class="brand" href="../"><img src="../icon.svg" alt="" width="34" height="34">S&amp;Logic Wiki</a>
+<div class="find" role="search"><input id="find" type="search" placeholder="press / to quick search" aria-label="Search the wiki" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found"></div>
+<div class="found" id="found" role="listbox" aria-label="Search results" hidden></div>
+<nav class="tree" id="tree" aria-label="All pages"><noscript><a href="../start">Getting started</a><a href="../script">S&amp;Script</a><a href="../functions">Functions</a><a href="../types">Types</a><a href="../events">Events</a><a href="../gadgets">Gadgets</a><a href="../chips">Logic chips</a></noscript></nav>
+</aside>
+<div class="body">
+<header class="top"><button class="icon" id="menu" type="button" aria-expanded="false" aria-controls="side">Menu</button><nav class="crumbs" aria-label="Where you are"><a href="../">Home</a><i>/</i><a href="../functions">Functions</a><i>/</i><a href="../f/group.signals-and-other-chips">Signals and other chips</a><i>/</i><b>chipsIn</b></nav><button class="icon" id="theme" type="button">Light</button></header>
+<div class="wrap">
+<main id="main">
+<h1 class="name">chipsIn</h1>
+<div class="sig"><b>chipsIn</b>(<span class="arg">group</span>: <a class="ty" href="../f/type.text">text</a>) <span class="gives">→ <a class="ty" href="../f/type.list">list</a></span></div><h2 id="description">Description</h2><p>The chips a signal to this group would reach now.</p>
+<h2 id="arguments">Arguments</h2><ol class="args"><li><span><a class="ty" href="../f/type.text">text</a></span> <b>group</b></li></ol>
+<h2 id="returns">Returns</h2><p><a class="ty" href="../f/type.list">list</a></p>
+<h2 id="example">Example</h2><pre><button class="icon copy" type="button">Copy</button><code><span class="t-k">local</span> listeners = <span class="t-f">chipsIn</span>(<span class="t-s">&quot;alarm&quot;</span>)
+<span class="t-f">print</span>(<span class="t-s">&quot;{#listeners} chips will hear the alarm&quot;</span>)
+<span class="t-f">signal</span>(<span class="t-s">&quot;alarm&quot;</span>, <span class="t-n">1</span>)</code></pre>
+<h2 id="also">See also</h2><div class="rows"><a class="row word" data-find="shared a named map shared by all your chips. it is lost when the game ends gtable" href="../f/shared"><span class="dot" style="--c:var(--violet)"></span><div><b>shared</b><span>A named map shared by all your chips. It is lost when the game ends</span></div></a><a class="row word" data-find="sharedall a named map shared by the chips of all players. it is lost when the game ends " href="../f/sharedAll"><span class="dot" style="--c:var(--violet)"></span><div><b>sharedAll</b><span>A named map shared by the chips of all players. It is lost when the game ends</span></div></a><a class="row word" data-find="chips a list of all your s&amp;script chips " href="../f/chips"><span class="dot" style="--c:var(--violet)"></span><div><b>chips</b><span>A list of all your S&amp;Script Chips</span></div></a><a class="row word" data-find="leaveall leaves all groups dscleargroups" href="../f/leaveAll"><span class="dot" style="--c:var(--violet)"></span><div><b>leaveAll</b><span>Leaves all groups</span></div></a><a class="row word" data-find="sharedmaps the names of all maps made with shared " href="../f/sharedMaps"><span class="dot" style="--c:var(--violet)"></span><div><b>sharedMaps</b><span>The names of all maps made with shared</span></div></a><a class="row word" data-find="removeshared empties and removes a map made with shared, for all your chips " href="../f/removeShared"><span class="dot" style="--c:var(--violet)"></span><div><b>removeShared</b><span>Empties and removes a map made with shared, for all your chips</span></div></a></div>
+<footer>S&amp;Logic is an addon for s&amp;box Sandbox. It's original work, inspired by Wiremod for Garry's Mod and not connected to it.</footer>
+</main>
+
+</div>
+</div>
+</body>
+</html>

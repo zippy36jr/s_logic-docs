@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" data-root="../" data-page="f/npcs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>npcs - S&amp;Logic Wiki</title>
+<meta name="description" content="A list of all NPCs">
+<meta property="og:site_name" content="S&amp;Logic Wiki"><meta property="og:title" content="npcs"><meta property="og:description" content="A list of all NPCs"><meta property="og:image" content="https://slogic.dev/img/preview.jpg"><meta property="og:url" content="https://slogic.dev/f/npcs">
+<link rel="canonical" href="https://slogic.dev/f/npcs">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../site.css">
+<script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t } catch {}</script>
+<script src="../menu.js" defer></script>
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<aside class="side" id="side">
+<a class="brand" href="../"><img src="../icon.svg" alt="" width="34" height="34">S&amp;Logic Wiki</a>
+<div class="find" role="search"><input id="find" type="search" placeholder="press / to quick search" aria-label="Search the wiki" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found"></div>
+<div class="found" id="found" role="listbox" aria-label="Search results" hidden></div>
+<nav class="tree" id="tree" aria-label="All pages"><noscript><a href="../start">Getting started</a><a href="../script">S&amp;Script</a><a href="../functions">Functions</a><a href="../types">Types</a><a href="../events">Events</a><a href="../gadgets">Gadgets</a><a href="../chips">Logic chips</a></noscript></nav>
+</aside>
+<div class="body">
+<header class="top"><button class="icon" id="menu" type="button" aria-expanded="false" aria-controls="side">Menu</button><nav class="crumbs" aria-label="Where you are"><a href="../">Home</a><i>/</i><a href="../functions">Functions</a><i>/</i><a href="../f/group.finding-entities">Finding entities</a><i>/</i><b>npcs</b></nav><button class="icon" id="theme" type="button">Light</button></header>
+<div class="wrap">
+<main id="main">
+<h1 class="name">npcs</h1>
+<div class="sig"><b>npcs</b>() <span class="gives">→ <a class="ty" href="../f/type.list">list</a></span></div><h2 id="description">Description</h2><p>A list of all NPCs.</p>
+<h2 id="example">Example</h2><pre><button class="icon copy" type="button">Copy</button><code><span class="t-k">for</span> i, npc <span class="t-k">in</span> <span class="t-f">ipairs</span>(<span class="t-f">npcs</span>()) <span class="t-k">do</span>
+	<span class="t-f">print</span>(<span class="t-s">&quot;{npc.name} is {round(npc:distance(me))} inches away&quot;</span>)
+<span class="t-k">end</span></code></pre>
+<h2 id="also">See also</h2><div class="rows"><a class="row word" data-find="players a list of all players " href="../f/players"><span class="dot" style="--c:var(--coral)"></span><div><b>players</b><span>A list of all players</span></div></a><a class="row word" data-find="things all entities that can move: props, vehicles, parts. for players, use players() " href="../f/things"><span class="dot" style="--c:var(--violet)"></span><div><b>things</b><span>All entities that can move: props, vehicles, parts. For players, use players()</span></div></a><a class="row word" data-find="near all entities within a radius around a position, including players " href="../f/near"><span class="dot" style="--c:var(--violet)"></span><div><b>near</b><span>All entities within a radius around a position, including players</span></div></a><a class="row word" data-find="inbox all entities in the box between two corners " href="../f/inBox"><span class="dot" style="--c:var(--violet)"></span><div><b>inBox</b><span>All entities in the box between two corners</span></div></a><a class="row word" data-find="incone all entities in a cone. degrees is the angle from the middle of the cone to its edge " href="../f/inCone"><span class="dot" style="--c:var(--violet)"></span><div><b>inCone</b><span>All entities in a cone. Degrees is the angle from the middle of the cone to its edge</span></div></a></div>
+<footer>S&amp;Logic is an addon for s&amp;box Sandbox. It's original work, inspired by Wiremod for Garry's Mod and not connected to it.</footer>
+</main>
+
+</div>
+</div>
+</body>
+</html>

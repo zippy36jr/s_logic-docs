@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" data-root="../" data-page="f/entity.reserve">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>entity.reserve - S&amp;Logic Wiki</title>
+<meta name="description" content="The spare ammo the player has for the weapon">
+<meta property="og:site_name" content="S&amp;Logic Wiki"><meta property="og:title" content="entity.reserve"><meta property="og:description" content="The spare ammo the player has for the weapon"><meta property="og:image" content="https://slogic.dev/img/preview.jpg"><meta property="og:url" content="https://slogic.dev/f/entity.reserve">
+<link rel="canonical" href="https://slogic.dev/f/entity.reserve">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../site.css">
+<script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t } catch {}</script>
+<script src="../menu.js" defer></script>
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<aside class="side" id="side">
+<a class="brand" href="../"><img src="../icon.svg" alt="" width="34" height="34">S&amp;Logic Wiki</a>
+<div class="find" role="search"><input id="find" type="search" placeholder="press / to quick search" aria-label="Search the wiki" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found"></div>
+<div class="found" id="found" role="listbox" aria-label="Search results" hidden></div>
+<nav class="tree" id="tree" aria-label="All pages"><noscript><a href="../start">Getting started</a><a href="../script">S&amp;Script</a><a href="../functions">Functions</a><a href="../types">Types</a><a href="../events">Events</a><a href="../gadgets">Gadgets</a><a href="../chips">Logic chips</a></noscript></nav>
+</aside>
+<div class="body">
+<header class="top"><button class="icon" id="menu" type="button" aria-expanded="false" aria-controls="side">Menu</button><nav class="crumbs" aria-label="Where you are"><a href="../">Home</a><i>/</i><a href="../types">Types</a><i>/</i><a href="../f/type.entity">entity</a><i>/</i><b>entity.reserve</b></nav><button class="icon" id="theme" type="button">Light</button></header>
+<div class="wrap">
+<main id="main">
+<h1 class="name">entity.reserve</h1>
+<div class="sig"><a class="of" href="../f/type.entity">entity</a>.<b>reserve</b> <span class="gives">→ <a class="ty" href="../f/type.number">number</a></span></div><h2 id="description">Description</h2><p>The spare ammo the player has for the weapon.</p>
+<div class="box"><b>You can change it</b><p>Give it a new value with <code>=</code>, as in <code>e.reserve = ...</code></p></div>
+<h2 id="example">Example</h2><pre><button class="icon copy" type="button">Copy</button><code><span class="t-c">-- Always have some spare ammo when you use the chip</span>
+<span class="t-k">on</span> <span class="t-k">use</span>(who) <span class="t-k">do</span>
+	<span class="t-k">if</span> who == owner <span class="t-k">and</span> owner.reserve &lt; <span class="t-n">60</span> <span class="t-k">then</span>
+		owner.reserve = <span class="t-n">60</span>
+	<span class="t-k">end</span>
+<span class="t-k">end</span></code></pre>
+<p class="meta">In Expression 2: <code>ammoCount</code></p>
+<h2 id="also">See also</h2><div class="rows"><a class="row word" data-find="entity.weaponname the name of the weapon the player is holding " href="../f/entity.weaponName"><span class="dot" style="--c:var(--blue)"></span><div><b>entity.weaponName</b><span>The name of the weapon the player is holding</span></div></a><a class="row word" data-find="entity.weapons a list of all weapons the player is carrying " href="../f/entity.weapons"><span class="dot" style="--c:var(--blue)"></span><div><b>entity.weapons</b><span>A list of all weapons the player is carrying</span></div></a><a class="row word" data-find="entity.clip the number of rounds left in the weapon&#x27;s magazine. can be set with = " href="../f/entity.clip"><span class="dot" style="--c:var(--blue)"></span><div><b>entity.clip</b><span>The number of rounds left in the weapon's magazine</span></div></a><a class="row word" data-find="entity.clipsize the number of rounds the weapon&#x27;s magazine holds " href="../f/entity.clipSize"><span class="dot" style="--c:var(--blue)"></span><div><b>entity.clipSize</b><span>The number of rounds the weapon's magazine holds</span></div></a><a class="row word" data-find="entity.tool the tool selected in the player&#x27;s tool gun " href="../f/entity.tool"><span class="dot" style="--c:var(--blue)"></span><div><b>entity.tool</b><span>The tool selected in the player's Tool Gun</span></div></a><a class="row word" data-find="entity:give gives you a weapon by its prefab, if the server allows it " href="../f/entity.give"><span class="dot" style="--c:var(--coral)"></span><div><b>entity:give</b><span>Gives you a weapon by its prefab, if the server allows it</span></div></a><a class="row word" data-find="entity:select switches to one of your weapons " href="../f/entity.select"><span class="dot" style="--c:var(--coral)"></span><div><b>entity:select</b><span>Switches to one of your weapons</span></div></a><a class="row word" data-find="entity:hasweapon the first weapon the player carries whose name contains this text, or nil " href="../f/entity.hasWeapon"><span class="dot" style="--c:var(--teal)"></span><div><b>entity:hasWeapon</b><span>The first weapon the player carries whose name contains this text, or nil</span></div></a></div>
+<footer>S&amp;Logic is an addon for s&amp;box Sandbox. It's original work, inspired by Wiremod for Garry's Mod and not connected to it.</footer>
+</main>
+
+</div>
+</div>
+</body>
+</html>

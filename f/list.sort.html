@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en" data-root="../" data-page="f/list.sort">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>list:sort - S&amp;Logic Wiki</title>
+<meta name="description" content="A sorted copy, from low to high or A to Z">
+<meta property="og:site_name" content="S&amp;Logic Wiki"><meta property="og:title" content="list:sort"><meta property="og:description" content="A sorted copy, from low to high or A to Z"><meta property="og:image" content="https://slogic.dev/img/preview.jpg"><meta property="og:url" content="https://slogic.dev/f/list.sort">
+<link rel="canonical" href="https://slogic.dev/f/list.sort">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../site.css">
+<script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t } catch {}</script>
+<script src="../menu.js" defer></script>
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<aside class="side" id="side">
+<a class="brand" href="../"><img src="../icon.svg" alt="" width="34" height="34">S&amp;Logic Wiki</a>
+<div class="find" role="search"><input id="find" type="search" placeholder="press / to quick search" aria-label="Search the wiki" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found"></div>
+<div class="found" id="found" role="listbox" aria-label="Search results" hidden></div>
+<nav class="tree" id="tree" aria-label="All pages"><noscript><a href="../start">Getting started</a><a href="../script">S&amp;Script</a><a href="../functions">Functions</a><a href="../types">Types</a><a href="../events">Events</a><a href="../gadgets">Gadgets</a><a href="../chips">Logic chips</a></noscript></nav>
+</aside>
+<div class="body">
+<header class="top"><button class="icon" id="menu" type="button" aria-expanded="false" aria-controls="side">Menu</button><nav class="crumbs" aria-label="Where you are"><a href="../">Home</a><i>/</i><a href="../types">Types</a><i>/</i><a href="../f/type.list">list</a><i>/</i><b>list:sort</b></nav><button class="icon" id="theme" type="button">Light</button></header>
+<div class="wrap">
+<main id="main">
+<h1 class="name">list:sort</h1>
+<p>There are 2 ways to use it.</p>
+<div class="sig"><a class="of" href="../f/type.list">list</a>:<b>sort</b>() <span class="gives">→ <a class="ty" href="../f/type.list">list</a></span></div><p>A sorted copy, from low to high or A to Z.</p>
+<div class="sig"><a class="of" href="../f/type.list">list</a>:<b>sort</b>(<span class="arg">by</span>: <a class="ty" href="../f/type.fn">function</a>) <span class="gives">→ <a class="ty" href="../f/type.list">list</a></span></div><p>A copy sorted by the result of a function: things:sort(function(x) return x.price end).</p>
+<h2 id="arguments">Arguments</h2><ol class="args"><li><span><a class="ty" href="../f/type.fn">function</a></span> <b>by</b></li></ol>
+<h2 id="returns">Returns</h2><p><a class="ty" href="../f/type.list">list</a></p>
+<h2 id="example">Example</h2><pre><button class="icon copy" type="button">Copy</button><code><span class="t-f">print</span>({<span class="t-n">5</span>, <span class="t-n">2</span>, <span class="t-n">8</span>, <span class="t-n">1</span>}:<span class="t-f">sort</span>())
+<span class="t-c">-- The cheapest first</span>
+<span class="t-k">local</span> shop = {{name = <span class="t-s">&quot;car&quot;</span>, price = <span class="t-n">500</span>}, {name = <span class="t-s">&quot;bike&quot;</span>, price = <span class="t-n">80</span>}}
+<span class="t-k">local</span> cheapest = shop:<span class="t-f">sort</span>(<span class="t-k">function</span>(item) <span class="t-k">return</span> item.price <span class="t-k">end</span>).first
+<span class="t-f">print</span>(cheapest.name)</code></pre><p class="outs">Output</p><pre class="shown"><code>{1, 2, 5, 8}
+bike</code></pre>
+<h2 id="also">See also</h2><div class="rows"><a class="row word" data-find="list:join joins all items into one text, separated by a comma or the text you give concat" href="../f/list.join"><span class="dot" style="--c:var(--teal)"></span><div><b>list:join</b><span>Joins all items into one text, separated by a comma or the text you give</span></div></a><a class="row word" data-find="list:reverse a copy in reverse order " href="../f/list.reverse"><span class="dot" style="--c:var(--teal)"></span><div><b>list:reverse</b><span>A copy in reverse order</span></div></a><a class="row word" data-find="list:shuffle a copy in random order " href="../f/list.shuffle"><span class="dot" style="--c:var(--teal)"></span><div><b>list:shuffle</b><span>A copy in random order</span></div></a><a class="row word" data-find="list.random a random item " href="../f/list.random"><span class="dot" style="--c:var(--blue)"></span><div><b>list.random</b><span>A random item</span></div></a><a class="row word" data-find="list.sum the sum of all numbers " href="../f/list.sum"><span class="dot" style="--c:var(--blue)"></span><div><b>list.sum</b><span>The sum of all numbers</span></div></a><a class="row word" data-find="list.average the average of all numbers " href="../f/list.average"><span class="dot" style="--c:var(--blue)"></span><div><b>list.average</b><span>The average of all numbers</span></div></a><a class="row word" data-find="list.min the smallest number " href="../f/list.min"><span class="dot" style="--c:var(--blue)"></span><div><b>list.min</b><span>The smallest number</span></div></a><a class="row word" data-find="list.max the largest number " href="../f/list.max"><span class="dot" style="--c:var(--blue)"></span><div><b>list.max</b><span>The largest number</span></div></a></div>
+<footer>S&amp;Logic is an addon for s&amp;box Sandbox. It's original work, inspired by Wiremod for Garry's Mod and not connected to it.</footer>
+</main>
+
+</div>
+</div>
+</body>
+</html>

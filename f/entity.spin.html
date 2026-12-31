@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" data-root="../" data-page="f/entity.spin">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>entity.spin - S&amp;Logic Wiki</title>
+<meta name="description" content="The angular velocity around the world&#x27;s X, Y and Z axes, in degrees per second">
+<meta property="og:site_name" content="S&amp;Logic Wiki"><meta property="og:title" content="entity.spin"><meta property="og:description" content="The angular velocity around the world&#x27;s X, Y and Z axes, in degrees per second"><meta property="og:image" content="https://slogic.dev/img/preview.jpg"><meta property="og:url" content="https://slogic.dev/f/entity.spin">
+<link rel="canonical" href="https://slogic.dev/f/entity.spin">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../site.css">
+<script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t } catch {}</script>
+<script src="../menu.js" defer></script>
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<aside class="side" id="side">
+<a class="brand" href="../"><img src="../icon.svg" alt="" width="34" height="34">S&amp;Logic Wiki</a>
+<div class="find" role="search"><input id="find" type="search" placeholder="press / to quick search" aria-label="Search the wiki" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found"></div>
+<div class="found" id="found" role="listbox" aria-label="Search results" hidden></div>
+<nav class="tree" id="tree" aria-label="All pages"><noscript><a href="../start">Getting started</a><a href="../script">S&amp;Script</a><a href="../functions">Functions</a><a href="../types">Types</a><a href="../events">Events</a><a href="../gadgets">Gadgets</a><a href="../chips">Logic chips</a></noscript></nav>
+</aside>
+<div class="body">
+<header class="top"><button class="icon" id="menu" type="button" aria-expanded="false" aria-controls="side">Menu</button><nav class="crumbs" aria-label="Where you are"><a href="../">Home</a><i>/</i><a href="../types">Types</a><i>/</i><a href="../f/type.entity">entity</a><i>/</i><b>entity.spin</b></nav><button class="icon" id="theme" type="button">Light</button></header>
+<div class="wrap">
+<main id="main">
+<h1 class="name">entity.spin</h1>
+<div class="sig"><a class="of" href="../f/type.entity">entity</a>.<b>spin</b> <span class="gives">→ <a class="ty" href="../f/type.vec">vec</a></span></div><h2 id="description">Description</h2><p>The angular velocity around the world's X, Y and Z axes, in degrees per second.</p>
+<div class="box"><b>You can change it</b><p>Give it a new value with <code>=</code>, as in <code>e.spin = ...</code></p></div>
+<h2 id="example">Example</h2><pre><button class="icon copy" type="button">Copy</button><code><span class="t-c">-- Keep the prop spinning, one turn every 2 seconds</span>
+<span class="t-k">on</span> tick <span class="t-k">do</span>
+	myProp.spin = <span class="t-f">vec</span>(<span class="t-n">0</span>, <span class="t-n">0</span>, <span class="t-n">180</span>)
+<span class="t-k">end</span></code></pre>
+<h2 id="also">See also</h2><div class="rows"><a class="row word" data-find="entity.velocity the velocity of the entity, in inches per second. can be set with = vel" href="../f/entity.velocity"><span class="dot" style="--c:var(--blue)"></span><div><b>entity.velocity</b><span>The velocity of the entity, in inches per second</span></div></a><a class="row word" data-find="entity.localvelocity the velocity relative to the entity: forward, left and up vell" href="../f/entity.localVelocity"><span class="dot" style="--c:var(--blue)"></span><div><b>entity.localVelocity</b><span>The velocity relative to the entity: forward, left and up</span></div></a><a class="row word" data-find="entity.speed the speed of the entity in any direction, in inches per second " href="../f/entity.speed"><span class="dot" style="--c:var(--blue)"></span><div><b>entity.speed</b><span>The speed of the entity in any direction, in inches per second</span></div></a><a class="row word" data-find="entity:speedat the velocity of a point on the entity velatpoint" href="../f/entity.speedAt"><span class="dot" style="--c:var(--teal)"></span><div><b>entity:speedAt</b><span>The velocity of a point on the entity</span></div></a><a class="row word" data-find="entity.localspin the angular velocity relative to the entity: roll, pitch and yaw angvelvector" href="../f/entity.localSpin"><span class="dot" style="--c:var(--blue)"></span><div><b>entity.localSpin</b><span>The angular velocity relative to the entity: roll, pitch and yaw</span></div></a><a class="row word" data-find="entity:push pushes the entity for one tick. force is mass times the speed gained per tick: `vec(0, 0, mass * 16)` roughly cancels gravity applyforce" href="../f/entity.push"><span class="dot" style="--c:var(--teal)"></span><div><b>entity:push</b><span>Pushes the entity for one tick. Force is mass times the speed gained per tick: <code>vec(0, 0, mass * 16)</code> roughly cancels gravity</span></div></a><a class="row word" data-find="entity:pushat pushes the entity at one point for one tick applyoffsetforce" href="../f/entity.pushAt"><span class="dot" style="--c:var(--teal)"></span><div><b>entity:pushAt</b><span>Pushes the entity at one point for one tick</span></div></a><a class="row word" data-find="entity:accelerate adds to the velocity of the entity, regardless of its mass " href="../f/entity.accelerate"><span class="dot" style="--c:var(--teal)"></span><div><b>entity:accelerate</b><span>Adds to the velocity of the entity, regardless of its mass</span></div></a></div>
+<footer>S&amp;Logic is an addon for s&amp;box Sandbox. It's original work, inspired by Wiremod for Garry's Mod and not connected to it.</footer>
+</main>
+
+</div>
+</div>
+</body>
+</html>

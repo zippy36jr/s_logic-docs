@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" data-root="../" data-page="f/realtime">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>realtime - S&amp;Logic Wiki</title>
+<meta name="description" content="Seconds of real time, unaffected by the game&#x27;s speed">
+<meta property="og:site_name" content="S&amp;Logic Wiki"><meta property="og:title" content="realtime"><meta property="og:description" content="Seconds of real time, unaffected by the game&#x27;s speed"><meta property="og:image" content="https://slogic.dev/img/preview.jpg"><meta property="og:url" content="https://slogic.dev/f/realtime">
+<link rel="canonical" href="https://slogic.dev/f/realtime">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../site.css">
+<script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t } catch {}</script>
+<script src="../menu.js" defer></script>
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<aside class="side" id="side">
+<a class="brand" href="../"><img src="../icon.svg" alt="" width="34" height="34">S&amp;Logic Wiki</a>
+<div class="find" role="search"><input id="find" type="search" placeholder="press / to quick search" aria-label="Search the wiki" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found"></div>
+<div class="found" id="found" role="listbox" aria-label="Search results" hidden></div>
+<nav class="tree" id="tree" aria-label="All pages"><noscript><a href="../start">Getting started</a><a href="../script">S&amp;Script</a><a href="../functions">Functions</a><a href="../types">Types</a><a href="../events">Events</a><a href="../gadgets">Gadgets</a><a href="../chips">Logic chips</a></noscript></nav>
+</aside>
+<div class="body">
+<header class="top"><button class="icon" id="menu" type="button" aria-expanded="false" aria-controls="side">Menu</button><nav class="crumbs" aria-label="Where you are"><a href="../">Home</a><i>/</i><a href="../functions">Functions</a><i>/</i><a href="../f/group.time">Time</a><i>/</i><b>realtime</b></nav><button class="icon" id="theme" type="button">Light</button></header>
+<div class="wrap">
+<main id="main">
+<h1 class="name">realtime</h1>
+<div class="sig"><b>realtime</b> <span class="gives">→ <a class="ty" href="../f/type.number">number</a></span></div><h2 id="description">Description</h2><p>Seconds of real time, unaffected by the game's speed.</p>
+<h2 id="example">Example</h2><pre><button class="icon copy" type="button">Copy</button><code><span class="t-c">-- Compare game time with real time</span>
+<span class="t-k">local</span> game = time
+<span class="t-k">local</span> real = realtime
+<span class="t-k">wait</span> <span class="t-n">10</span>
+<span class="t-f">print</span>(<span class="t-s">&quot;Game: {round(time - game, 2)} seconds&quot;</span>)
+<span class="t-f">print</span>(<span class="t-s">&quot;Real: {round(realtime - real, 2)} seconds&quot;</span>)</code></pre>
+<p class="meta">In Expression 2: <code>systime</code></p>
+<h2 id="also">See also</h2><div class="rows"><a class="row word" data-find="time seconds since the game started curtime" href="../f/time"><span class="dot" style="--c:var(--violet)"></span><div><b>time</b><span>Seconds since the game started</span></div></a><a class="row word" data-find="uptime seconds since this chip started " href="../f/uptime"><span class="dot" style="--c:var(--violet)"></span><div><b>uptime</b><span>Seconds since this chip started</span></div></a><a class="row word" data-find="ticklength the time between two ticks, in seconds tickinterval" href="../f/tickLength"><span class="dot" style="--c:var(--violet)"></span><div><b>tickLength</b><span>The time between two ticks, in seconds</span></div></a><a class="row word" data-find="clock the local date and time: year, month, day, hour, minute, second, weekday, yearday. weekday 1 is monday " href="../f/clock"><span class="dot" style="--c:var(--violet)"></span><div><b>clock</b><span>The local date and time: year, month, day, hour, minute, second, weekday, yearday. weekday 1 is Monday</span></div></a><a class="row word" data-find="clockutc the date and time in utc. weekday 1 is monday " href="../f/clockUtc"><span class="dot" style="--c:var(--violet)"></span><div><b>clockUtc</b><span>The date and time in UTC. weekday 1 is Monday</span></div></a><a class="row word" data-find="clockat the date and time of a unix timestamp, in utc. weekday 1 is monday " href="../f/clockAt"><span class="dot" style="--c:var(--violet)"></span><div><b>clockAt</b><span>The date and time of a Unix timestamp, in UTC. weekday 1 is Monday</span></div></a></div>
+<footer>S&amp;Logic is an addon for s&amp;box Sandbox. It's original work, inspired by Wiremod for Garry's Mod and not connected to it.</footer>
+</main>
+
+</div>
+</div>
+</body>
+</html>

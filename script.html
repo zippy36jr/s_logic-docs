@@ -1,32 +1,35 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-root="" data-page="script">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>S&amp;Script, the language - S&amp;Logic docs</title>
+<title>S&amp;Script, the language - S&amp;Logic Wiki</title>
 <meta name="description" content="A programming language made for building: move props, draw on screens, make holograms, and wait without timers.">
-<meta property="og:title" content="S&amp;Script, the language - S&amp;Logic docs"><meta property="og:description" content="A programming language made for building: move props, draw on screens, make holograms, and wait without timers."><meta property="og:image" content="https://zippy36jr.github.io/s_logic-docs/img/preview.jpg"><meta property="og:url" content="https://zippy36jr.github.io/s_logic-docs/script.html">
+<meta property="og:site_name" content="S&amp;Logic Wiki"><meta property="og:title" content="S&amp;Script, the language"><meta property="og:description" content="A programming language made for building: move props, draw on screens, make holograms, and wait without timers."><meta property="og:image" content="https://slogic.dev/img/preview.jpg"><meta property="og:url" content="https://slogic.dev/script">
+<link rel="canonical" href="https://slogic.dev/script">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="site.css">
 <script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t } catch {}</script>
+<script src="menu.js" defer></script>
 <script src="site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the page</a>
-<header class="top">
-<button class="icon" id="menu" type="button" aria-expanded="false" aria-controls="side">Menu</button>
-<a class="brand" href="index.html">S<b>&amp;</b>Logic<span>docs</span></a>
-<div class="find" role="search"><input id="find" type="search" placeholder="Search parts, functions and guides" aria-label="Search parts, functions and guides" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found"><kbd>/</kbd><div class="found" id="found" role="listbox" hidden></div></div>
-<button class="icon" id="theme" type="button">Light</button>
-</header>
+<aside class="side" id="side">
+<a class="brand" href="./"><img src="icon.svg" alt="" width="34" height="34">S&amp;Logic Wiki</a>
+<div class="find" role="search"><input id="find" type="search" placeholder="press / to quick search" aria-label="Search the wiki" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found"></div>
+<div class="found" id="found" role="listbox" aria-label="Search results" hidden></div>
+<nav class="tree" id="tree" aria-label="All pages"><noscript><a href="start">Getting started</a><a href="script">S&amp;Script</a><a href="functions">Functions</a><a href="types">Types</a><a href="events">Events</a><a href="gadgets">Gadgets</a><a href="chips">Logic chips</a></noscript></nav>
+</aside>
+<div class="body">
+<header class="top"><button class="icon" id="menu" type="button" aria-expanded="false" aria-controls="side">Menu</button><nav class="crumbs" aria-label="Where you are"><a href="./">Home</a><i>/</i><b>S&amp;Script, the language</b></nav><button class="icon" id="theme" type="button">Light</button></header>
 <div class="wrap toc">
-<nav class="side" id="side" aria-label="All pages"><p>Start</p><a href="index.html">Overview</a><a href="start.html">Getting started</a><a href="wiring.html">Wiring</a><a href="screens.html">Screens on props</a><a href="admin.html">For server admins</a><a href="faq.html">Questions and fixes</a><p>Build guides</p><a href="build-first-light.html">A lamp with a switch</a><a href="build-porch-light.html">A light that greets people</a><a href="build-scoreboard.html">A scoreboard</a><a href="build-traffic-light.html">A traffic light</a><a href="build-code-lock.html">A door with a code</a><a href="build-hover-platform.html">A hovering platform</a><a href="build-car.html">A car you can drive</a><p>S&amp;Script</p><a href="script.html" aria-current=page>The language</a><a href="blocks.html">Without code: blocks</a><a href="editor.html">The code editor</a><a href="examples.html">Examples</a><a href="functions.html">All functions</a><a href="addons.html">Add your own functions</a><a href="wiremod.html">Coming from Wiremod</a><a href="e2-values.html">E2: values and text</a><a href="e2-world.html">E2: the world</a><p>Gadgets</p><a href="gadgets.html">All gadgets<i>106</i></a><a href="gadgets-inputs.html">Inputs<i>12</i></a><a href="gadgets-sensors.html">Sensors<i>21</i></a><a href="gadgets-outputs.html">Outputs<i>20</i></a><a href="gadgets-motion.html">Motion<i>22</i></a><a href="gadgets-screens.html">Screens<i>19</i></a><a href="gadgets-data.html">Data<i>11</i></a><a href="gadgets-code.html">Code<i>1</i></a><p>Chips</p><a href="chips.html">All chips<i>225</i></a><a href="chips-logic.html">Logic<i>14</i></a><a href="chips-compare.html">Compare<i>9</i></a><a href="chips-math.html">Math<i>26</i></a><a href="chips-angles.html">Angles<i>10</i></a><a href="chips-memory.html">Memory<i>12</i></a><a href="chips-choose.html">Choose<i>5</i></a><a href="chips-bits.html">Bits<i>7</i></a><a href="chips-time.html">Time<i>15</i></a><a href="chips-random.html">Random<i>2</i></a><a href="chips-vectors.html">Vectors<i>9</i></a><a href="chips-text.html">Text<i>18</i></a><a href="chips-any.html">Any<i>9</i></a><a href="chips-vector-wires.html">Vector Wires<i>26</i></a><a href="chips-angle-wires.html">Angle Wires<i>12</i></a><a href="chips-lists.html">Lists<i>9</i></a><a href="chips-entities.html">Entities<i>27</i></a><a href="chips-search.html">Search<i>8</i></a><a href="chips-more-math.html">More Math<i>7</i></a></nav>
 <main id="main">
 <h1>S&amp;Script, the language</h1>
 <p class="lead">A programming language made for building: move props, draw on screens, make holograms, and wait without timers.</p>
 <p>S&amp;Script is the programming language of S&amp;Logic. You write a small program, put it in an S&amp;Script Chip, and it can calculate, move props, draw on screens, make holograms, listen to chat and wire itself to other parts.</p>
 <figure><img src="img/script.webp" alt="A radar and holograms, drawn by one program" width="1600" height="900" loading="lazy"></figure>
-<p>It reads like <strong>Lua</strong>, the language of Garry's Mod, and does what Expression 2 does. Errors are found while you type, and code can simply <code>wait</code>. If you'd rather not type at all, build the same programs from <a href="blocks.html">blocks</a>.</p>
+<p>It reads like <strong>Lua</strong>, the language of Garry's Mod, and does what Expression 2 does. Errors are found while you type, and code can simply <code>wait</code>. If you'd rather not type at all, build the same programs from <a href="blocks">blocks</a>.</p>
 <h2 id="start">Start<a class="link" href="#start" aria-label="Link to this part">#</a></h2>
 <ol><li>Pick <strong>S&amp;Script Chip</strong> in the S&amp;Logic tab of the spawn menu, choose an example, and click a prop.</li><li>Right-click the chip to open its code. Ctrl+Enter sends your changes to it. You can also close the editor and click a chip, or a new spot, to use the program that was open.</li><li>Its inputs and outputs appear under their own names in the Wire Tool.</li></ol>
 <p>The chip's output appears on the left of your screen. A red light means an error: look at the chip to read it.</p>
@@ -92,18 +95,18 @@ x &gt; <span class="t-n">3</span> <span class="t-k">and</span> <span class="t-s"
 <p>Each step of the code costs about half a microsecond. A chip can use about 4,000 steps per tick on average, and up to 100,000 at once. <code>load</code> tells you how close you are to the limit, from 0 to 100. Put a <code>wait</code> in long loops, and use one function that does a lot (<code>list.sum</code>) instead of a loop where you can.</p>
 <p><strong>The chip's model.</strong> Write <code>model &quot;speaker_radio&quot;</code> at the top, and the chip gets that model when you place it. You can use the name of one of S&amp;Logic's own models, or the path of any model: right-click it in the spawn menu, choose <strong>Copy</strong>, and paste it between the quotes. That also works for models from other games, such as <code>model &quot;mount:mount://gmod/models/props_junk/garbage_plasticbottle003a.mdl.vmdl&quot;</code>, and in <code>holo</code> and <code>spawnProp</code>. Players without that game see a stand-in: the usual chip, or a box. Without it, the chip has its usual body.</p>
 <p><strong>The chip itself</strong> is <code>me</code>, or <code>entity()</code> if you're used to Expression 2. <code>myProp</code> is what it's attached to, and <code>owner</code> is you.</p>
-<p><strong>Wires by name.</strong> Inputs and outputs are wired automatically to parts with the same name or label when you place the chip. See <a href="wiring.html#wiring-by-name">Wiring</a>.</p>
+<p><strong>Wires by name.</strong> Inputs and outputs are wired automatically to parts with the same name or label when you place the chip. See <a href="wiring#wiring-by-name">Wiring</a>.</p>
 <h3 id="more-than-one-file">More than one file<a class="link" href="#more-than-one-file" aria-label="Link to this part">#</a></h3>
 <p><code>use &quot;name&quot;</code> loads another one of your files, or a library from an addon.</p>
 <p><strong>Code for more than one server.</strong> <code>#if entity.ignite</code> ... <code>#else</code> ... <code>#end</code> leaves code out when the server doesn't have a function, event, type or library, or has its module turned off. <code>#if not name</code> turns it round.</p>
 <h2 id="all-functions">All functions<a class="link" href="#all-functions" aria-label="Link to this part">#</a></h2>
-<p>They're in the editor, in the panel on the right, which you can search. The same list is on <a href="functions.html">All functions</a>.</p>
+<p>They're in the editor, in the panel on the right, which you can search. The same list is on <a href="functions">All functions</a>.</p>
 <h2 id="add-your-own">Add your own<a class="link" href="#add-your-own" aria-label="Link to this part">#</a></h2>
-<p>Other Workshop addons can add functions, events and types: see <a href="addons.html">Add your own functions</a>.</p>
-<nav class="next" aria-label="Pages before and after"><a href="build-car.html">← A car you can drive</a><a href="blocks.html">Without code: blocks →</a></nav>
+<p>Other Workshop addons can add functions, events and types: see <a href="addons">Add your own functions</a>.</p>
 <footer>S&amp;Logic is an addon for s&amp;box Sandbox. It's original work, inspired by Wiremod for Garry's Mod and not connected to it.</footer>
 </main>
 <nav class="on-page" aria-label="On this page"><b>On this page</b><a href=#start>Start</a><a href=#the-language-in-one-page>The language in one page</a><a href=#when-code-runs>When code runs</a><a href=#different-from-lua>Different from Lua</a><a href=#without-code-blocks>Without code: blocks</a><a href=#code-in-the-older-style>Code in the older style</a><a href=#good-to-know>Good to know</a><a href=#rules-and-limits>Rules and limits</a><a href=#all-functions>All functions</a><a href=#add-your-own>Add your own</a></nav>
+</div>
 </div>
 </body>
 </html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en" data-root="../" data-page="f/entity.unjoin">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>entity:unjoin - S&amp;Logic Wiki</title>
+<meta name="description" content="Removes the joints of an entity you own: all of them, or only those to another entity. Returns how many">
+<meta property="og:site_name" content="S&amp;Logic Wiki"><meta property="og:title" content="entity:unjoin"><meta property="og:description" content="Removes the joints of an entity you own: all of them, or only those to another entity. Returns how many"><meta property="og:image" content="https://slogic.dev/img/preview.jpg"><meta property="og:url" content="https://slogic.dev/f/entity.unjoin">
+<link rel="canonical" href="https://slogic.dev/f/entity.unjoin">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../site.css">
+<script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t } catch {}</script>
+<script src="../menu.js" defer></script>
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<aside class="side" id="side">
+<a class="brand" href="../"><img src="../icon.svg" alt="" width="34" height="34">S&amp;Logic Wiki</a>
+<div class="find" role="search"><input id="find" type="search" placeholder="press / to quick search" aria-label="Search the wiki" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found"></div>
+<div class="found" id="found" role="listbox" aria-label="Search results" hidden></div>
+<nav class="tree" id="tree" aria-label="All pages"><noscript><a href="../start">Getting started</a><a href="../script">S&amp;Script</a><a href="../functions">Functions</a><a href="../types">Types</a><a href="../events">Events</a><a href="../gadgets">Gadgets</a><a href="../chips">Logic chips</a></noscript></nav>
+</aside>
+<div class="body">
+<header class="top"><button class="icon" id="menu" type="button" aria-expanded="false" aria-controls="side">Menu</button><nav class="crumbs" aria-label="Where you are"><a href="../">Home</a><i>/</i><a href="../types">Types</a><i>/</i><a href="../f/type.entity">entity</a><i>/</i><b>entity:unjoin</b></nav><button class="icon" id="theme" type="button">Light</button></header>
+<div class="wrap">
+<main id="main">
+<h1 class="name">entity:unjoin</h1>
+<p>There are 2 ways to use it.</p>
+<div class="sig"><a class="of" href="../f/type.entity">entity</a>:<b>unjoin</b>(<span class="arg">from?</span>: <a class="ty" href="../f/type.entity">entity</a>) <span class="gives">→ <a class="ty" href="../f/type.number">number</a></span></div><p>Removes the joints of an entity you own: all of them, or only those to another entity. Returns how many.</p>
+<div class="sig"><a class="of" href="../f/type.entity">entity</a>:<b>unjoin</b>(<span class="arg">kind</span>: <a class="ty" href="../f/type.text">text</a>, <span class="arg">from?</span>: <a class="ty" href="../f/type.entity">entity</a>) <span class="gives">→ <a class="ty" href="../f/type.number">number</a></span></div><p>Removes the joints of one kind from an entity you own: all of them, or only those to another entity. Returns how many.</p>
+<h2 id="arguments">Arguments</h2><ol class="args"><li><span><a class="ty" href="../f/type.entity">entity</a></span> <b>from</b><i>optional</i></li><li><span><a class="ty" href="../f/type.text">text</a></span> <b>kind</b></li></ol>
+<h2 id="returns">Returns</h2><p><a class="ty" href="../f/type.number">number</a></p>
+<h2 id="example">Example</h2><pre><button class="icon copy" type="button">Copy</button><code><span class="t-c">-- Use the chip to drop everything that&#x27;s welded on</span>
+<span class="t-k">on</span> <span class="t-k">use</span> <span class="t-k">do</span>
+	<span class="t-k">local</span> count = myProp:<span class="t-f">unjoin</span>(<span class="t-s">&quot;weld&quot;</span>)
+	<span class="t-f">print</span>(<span class="t-s">&quot;Removed {count} welds&quot;</span>)
+<span class="t-k">end</span></code></pre>
+<p class="meta">In Expression 2: <code>constraintBreak</code></p>
+<h2 id="also">See also</h2><div class="rows"><a class="row word" data-find="entity.length the length of the rope, rod or spring. can be set with = " href="../f/entity.length"><span class="dot" style="--c:var(--blue)"></span><div><b>entity.length</b><span>The length of the rope, rod or spring</span></div></a><a class="row word" data-find="entity:detach detaches the entity from the one it is attached to parentto deparent" href="../f/entity.detach"><span class="dot" style="--c:var(--teal)"></span><div><b>entity:detach</b><span>Detaches the entity from the one it is attached to</span></div></a><a class="row word" data-find="entity.localpos the position relative to the entity it is attached to. can be set with = " href="../f/entity.localPos"><span class="dot" style="--c:var(--blue)"></span><div><b>entity.localPos</b><span>The position relative to the entity it is attached to</span></div></a><a class="row word" data-find="entity.localangle the angle relative to the entity it is attached to. can be set with = " href="../f/entity.localAngle"><span class="dot" style="--c:var(--blue)"></span><div><b>entity.localAngle</b><span>The angle relative to the entity it is attached to</span></div></a><a class="row word" data-find="entity:setsetting changes a setting of an entity you own, just like in its context menu. e.settings lists them " href="../f/entity.setSetting"><span class="dot" style="--c:var(--teal)"></span><div><b>entity:setSetting</b><span>Changes a setting of an entity you own, just like in its context menu. e.settings lists them</span></div></a></div>
+<footer>S&amp;Logic is an addon for s&amp;box Sandbox. It's original work, inspired by Wiremod for Garry's Mod and not connected to it.</footer>
+</main>
+
+</div>
+</div>
+</body>
+</html>

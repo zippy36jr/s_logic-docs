@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" data-root="../" data-page="f/word.if">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>if - S&amp;Logic Wiki</title>
+<meta name="description" content="Runs a block only when a condition is true. 0, empty text, nil and entities that are gone count as false">
+<meta property="og:site_name" content="S&amp;Logic Wiki"><meta property="og:title" content="if"><meta property="og:description" content="Runs a block only when a condition is true. 0, empty text, nil and entities that are gone count as false"><meta property="og:image" content="https://slogic.dev/img/preview.jpg"><meta property="og:url" content="https://slogic.dev/f/word.if">
+<link rel="canonical" href="https://slogic.dev/f/word.if">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../site.css">
+<script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t } catch {}</script>
+<script src="../menu.js" defer></script>
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<aside class="side" id="side">
+<a class="brand" href="../"><img src="../icon.svg" alt="" width="34" height="34">S&amp;Logic Wiki</a>
+<div class="find" role="search"><input id="find" type="search" placeholder="press / to quick search" aria-label="Search the wiki" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found"></div>
+<div class="found" id="found" role="listbox" aria-label="Search results" hidden></div>
+<nav class="tree" id="tree" aria-label="All pages"><noscript><a href="../start">Getting started</a><a href="../script">S&amp;Script</a><a href="../functions">Functions</a><a href="../types">Types</a><a href="../events">Events</a><a href="../gadgets">Gadgets</a><a href="../chips">Logic chips</a></noscript></nav>
+</aside>
+<div class="body">
+<header class="top"><button class="icon" id="menu" type="button" aria-expanded="false" aria-controls="side">Menu</button><nav class="crumbs" aria-label="Where you are"><a href="../">Home</a><i>/</i><a href="../keywords">Keywords</a><i>/</i><b>if</b></nav><button class="icon" id="theme" type="button">Light</button></header>
+<div class="wrap">
+<main id="main">
+<h1 class="name">if</h1>
+<div class="sig"><span class="t-k">if</span> Speed &gt; <span class="t-n">5</span> <span class="t-k">then</span> ... <span class="t-k">elseif</span> Speed &gt; <span class="t-n">0</span> <span class="t-k">then</span> ... <span class="t-k">else</span> ... <span class="t-k">end</span></div><h2 id="description">Description</h2><p>Runs a block only when a condition is true. 0, empty text, nil and entities that are gone count as false.</p>
+<h2 id="example">Example</h2><pre><button class="icon copy" type="button">Copy</button><code><span class="t-k">in</span> Speed
+
+<span class="t-k">on</span> input Speed <span class="t-k">do</span>
+	<span class="t-k">if</span> Speed &gt; <span class="t-n">100</span> <span class="t-k">then</span> <span class="t-f">print</span>(<span class="t-s">&quot;Slow down&quot;</span>)
+	<span class="t-k">elseif</span> Speed &gt; <span class="t-n">0</span> <span class="t-k">then</span> <span class="t-f">print</span>(<span class="t-s">&quot;Driving&quot;</span>)
+	<span class="t-k">else</span> <span class="t-f">print</span>(<span class="t-s">&quot;Standing still&quot;</span>) <span class="t-k">end</span>
+<span class="t-k">end</span></code></pre>
+<h2 id="also">See also</h2><div class="rows"><a class="row word" data-find="on runs its block when something happens: tick, start, input, chat, use, and more " href="../f/word.on"><span class="dot" style="--c:var(--k-list)"></span><div><b>on</b><span>Runs its block when something happens: tick, start, input, chat, use, and more</span></div></a><a class="row word" data-find="every runs its block repeatedly, with this many seconds in between " href="../f/word.every"><span class="dot" style="--c:var(--k-list)"></span><div><b>every</b><span>Runs its block repeatedly, with this many seconds in between</span></div></a><a class="row word" data-find="after runs its block once, after this many seconds. the code below it runs right away " href="../f/word.after"><span class="dot" style="--c:var(--k-list)"></span><div><b>after</b><span>Runs its block once, after this many seconds. The code below it runs right away</span></div></a><a class="row word" data-find="wait pauses here for this many seconds. `wait until speed &gt; 5` pauses until a condition is true, `wait` pauses for one tick " href="../f/word.wait"><span class="dot" style="--c:var(--k-list)"></span><div><b>wait</b><span>Pauses here for this many seconds. <code>wait until Speed &gt; 5</code> pauses until a condition is true, <code>wait</code> pauses for one tick</span></div></a><a class="row word" data-find="else its block runs when the condition of the if isn&#x27;t true " href="../f/word.else"><span class="dot" style="--c:var(--k-list)"></span><div><b>else</b><span>Its block runs when the condition of the if isn't true</span></div></a><a class="row word" data-find="elseif tests another condition when the ones before it aren&#x27;t true " href="../f/word.elseif"><span class="dot" style="--c:var(--k-list)"></span><div><b>elseif</b><span>Tests another condition when the ones before it aren't true</span></div></a><a class="row word" data-find="while repeats a block as long as a condition is true " href="../f/word.while"><span class="dot" style="--c:var(--k-list)"></span><div><b>while</b><span>Repeats a block as long as a condition is true</span></div></a><a class="row word" data-find="do starts the block of a loop or an event. on its own, it keeps its variables to itself " href="../f/word.do"><span class="dot" style="--c:var(--k-list)"></span><div><b>do</b><span>Starts the block of a loop or an event. On its own, it keeps its variables to itself</span></div></a></div>
+<footer>S&amp;Logic is an addon for s&amp;box Sandbox. It's original work, inspired by Wiremod for Garry's Mod and not connected to it.</footer>
+</main>
+
+</div>
+</div>
+</body>
+</html>

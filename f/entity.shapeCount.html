@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" data-root="../" data-page="f/entity.shapeCount">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>entity.shapeCount - S&amp;Logic Wiki</title>
+<meta name="description" content="The number of shapes on the screen">
+<meta property="og:site_name" content="S&amp;Logic Wiki"><meta property="og:title" content="entity.shapeCount"><meta property="og:description" content="The number of shapes on the screen"><meta property="og:image" content="https://slogic.dev/img/preview.jpg"><meta property="og:url" content="https://slogic.dev/f/entity.shapeCount">
+<link rel="canonical" href="https://slogic.dev/f/entity.shapeCount">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../site.css">
+<script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t } catch {}</script>
+<script src="../menu.js" defer></script>
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<aside class="side" id="side">
+<a class="brand" href="../"><img src="../icon.svg" alt="" width="34" height="34">S&amp;Logic Wiki</a>
+<div class="find" role="search"><input id="find" type="search" placeholder="press / to quick search" aria-label="Search the wiki" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found"></div>
+<div class="found" id="found" role="listbox" aria-label="Search results" hidden></div>
+<nav class="tree" id="tree" aria-label="All pages"><noscript><a href="../start">Getting started</a><a href="../script">S&amp;Script</a><a href="../functions">Functions</a><a href="../types">Types</a><a href="../events">Events</a><a href="../gadgets">Gadgets</a><a href="../chips">Logic chips</a></noscript></nav>
+</aside>
+<div class="body">
+<header class="top"><button class="icon" id="menu" type="button" aria-expanded="false" aria-controls="side">Menu</button><nav class="crumbs" aria-label="Where you are"><a href="../">Home</a><i>/</i><a href="../types">Types</a><i>/</i><a href="../f/type.entity">entity</a><i>/</i><b>entity.shapeCount</b></nav><button class="icon" id="theme" type="button">Light</button></header>
+<div class="wrap">
+<main id="main">
+<h1 class="name">entity.shapeCount</h1>
+<div class="sig"><a class="of" href="../f/type.entity">entity</a>.<b>shapeCount</b> <span class="gives">→ <a class="ty" href="../f/type.number">number</a></span></div><h2 id="description">Description</h2><p>The number of shapes on the screen.</p>
+<h2 id="example">Example</h2><pre><button class="icon copy" type="button">Copy</button><code><span class="t-k">in</span> Screen: entity
+
+<span class="t-c">-- Add a dot with every use</span>
+<span class="t-k">on</span> <span class="t-k">use</span> <span class="t-k">do</span>
+	<span class="t-k">local</span> at = <span class="t-f">vec2</span>(<span class="t-f">random</span>(<span class="t-n">0</span>, <span class="t-n">512</span>), <span class="t-f">random</span>(<span class="t-n">0</span>, <span class="t-n">284</span>))
+	Screen:<span class="t-f">circle</span>(Screen.shapeCount + <span class="t-n">1</span>, at, <span class="t-n">10</span>)
+	<span class="t-f">print</span>(<span class="t-s">&quot;There are {Screen.shapeCount} dots now&quot;</span>)
+<span class="t-k">end</span></code></pre>
+<p class="meta">In Expression 2: <code>egpNumObjects</code></p>
+<h2 id="also">See also</h2><div class="rows"><a class="row word" data-find="entity:marker draws a marker over a position in the world. works best on a hud egp3dtracker" href="../f/entity.marker"><span class="dot" style="--c:var(--teal)"></span><div><b>entity:marker</b><span>Draws a marker over a position in the world. Works best on a HUD</span></div></a><a class="row word" data-find="entity:clear clears the screen egpclear" href="../f/entity.clear"><span class="dot" style="--c:var(--teal)"></span><div><b>entity:clear</b><span>Clears the screen</span></div></a><a class="row word" data-find="entity:erase removes one shape from the screen egpremove" href="../f/entity.erase"><span class="dot" style="--c:var(--teal)"></span><div><b>entity:erase</b><span>Removes one shape from the screen</span></div></a><a class="row word" data-find="entity:getshape the shape with this id, or nil when there is none " href="../f/entity.getShape"><span class="dot" style="--c:var(--teal)"></span><div><b>entity:getShape</b><span>The shape with this id, or nil when there is none</span></div></a><a class="row word" data-find="entity.screensize the width and height of the screen&#x27;s drawing area. can be set with = " href="../f/entity.screenSize"><span class="dot" style="--c:var(--blue)"></span><div><b>entity.screenSize</b><span>The width and height of the screen's drawing area</span></div></a><a class="row word" data-find="entity:cursor the position on the screen a player is looking at, or -1, -1 when they aren&#x27;t egpcursor" href="../f/entity.cursor"><span class="dot" style="--c:var(--teal)"></span><div><b>entity:cursor</b><span>The position on the screen a player is looking at, or -1, -1 when they aren't</span></div></a><a class="row word" data-find="entity:showto sets which players see a hud. they have to agree first " href="../f/entity.showTo"><span class="dot" style="--c:var(--teal)"></span><div><b>entity:showTo</b><span>Sets which players see a HUD. They have to agree first</span></div></a><a class="row word" data-find="entity:wedgeoutline draws the outline of a pie slice between two angles in degrees. 0 points right, and they go clockwise " href="../f/entity.wedgeOutline"><span class="dot" style="--c:var(--teal)"></span><div><b>entity:wedgeOutline</b><span>Draws the outline of a pie slice between two angles in degrees. 0 points right, and they go clockwise</span></div></a></div>
+<footer>S&amp;Logic is an addon for s&amp;box Sandbox. It's original work, inspired by Wiremod for Garry's Mod and not connected to it.</footer>
+</main>
+
+</div>
+</div>
+</body>
+</html>

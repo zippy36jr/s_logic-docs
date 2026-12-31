@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" data-root="../" data-page="f/entity.npcStop">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>entity:npcStop - S&amp;Logic Wiki</title>
+<meta name="description" content="Makes an NPC you own stop, and lets it decide for itself again">
+<meta property="og:site_name" content="S&amp;Logic Wiki"><meta property="og:title" content="entity:npcStop"><meta property="og:description" content="Makes an NPC you own stop, and lets it decide for itself again"><meta property="og:image" content="https://slogic.dev/img/preview.jpg"><meta property="og:url" content="https://slogic.dev/f/entity.npcStop">
+<link rel="canonical" href="https://slogic.dev/f/entity.npcStop">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../site.css">
+<script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t } catch {}</script>
+<script src="../menu.js" defer></script>
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<aside class="side" id="side">
+<a class="brand" href="../"><img src="../icon.svg" alt="" width="34" height="34">S&amp;Logic Wiki</a>
+<div class="find" role="search"><input id="find" type="search" placeholder="press / to quick search" aria-label="Search the wiki" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found"></div>
+<div class="found" id="found" role="listbox" aria-label="Search results" hidden></div>
+<nav class="tree" id="tree" aria-label="All pages"><noscript><a href="../start">Getting started</a><a href="../script">S&amp;Script</a><a href="../functions">Functions</a><a href="../types">Types</a><a href="../events">Events</a><a href="../gadgets">Gadgets</a><a href="../chips">Logic chips</a></noscript></nav>
+</aside>
+<div class="body">
+<header class="top"><button class="icon" id="menu" type="button" aria-expanded="false" aria-controls="side">Menu</button><nav class="crumbs" aria-label="Where you are"><a href="../">Home</a><i>/</i><a href="../types">Types</a><i>/</i><a href="../f/type.entity">entity</a><i>/</i><b>entity:npcStop</b></nav><button class="icon" id="theme" type="button">Light</button></header>
+<div class="wrap">
+<main id="main">
+<h1 class="name">entity:npcStop</h1>
+<div class="box warn"><b>Off by default</b><p>Needs the <a href="../admin#sscript-modules">Spawn Entities &amp; NPCs</a> module. An admin has to turn it on, because it could be used to cheat.</p></div>
+<div class="sig"><a class="of" href="../f/type.entity">entity</a>:<b>npcStop</b>()</div><h2 id="description">Description</h2><p>Makes an NPC you own stop, and lets it decide for itself again.</p>
+<h2 id="example">Example</h2><pre><button class="icon copy" type="button">Copy</button><code><span class="t-k">in</span> Halt
+<span class="t-k">local</span> helper = <span class="t-f">spawnEntity</span>(<span class="t-s">&quot;scientist&quot;</span>, me.pos + <span class="t-f">vec</span>(<span class="t-n">60</span>, <span class="t-n">0</span>, <span class="t-n">0</span>))
+<span class="t-k">wait</span> <span class="t-n">0.5</span>
+helper:<span class="t-f">npcGo</span>(me.pos + <span class="t-f">vec</span>(<span class="t-n">1000</span>, <span class="t-n">0</span>, <span class="t-n">0</span>))
+<span class="t-k">on</span> input Halt <span class="t-k">do</span>
+	<span class="t-k">if</span> Halt <span class="t-k">then</span> helper:<span class="t-f">npcStop</span>() <span class="t-k">end</span>
+<span class="t-k">end</span></code></pre>
+<h2 id="also">See also</h2><div class="rows"><a class="row word" data-find="entity.isheld 1 while a player holds the entity with a physgun or their hands isplayerholding" href="../f/entity.isHeld"><span class="dot" style="--c:var(--blue)"></span><div><b>entity.isHeld</b><span>1 while a player holds the entity with a physgun or their hands</span></div></a><a class="row word" data-find="entity.settings the names and values of the settings players can change in the context menu of an s&amp;logic part or one of the game&#x27;s own entities. it has to be yours, as a setting can be a secret code " href="../f/entity.settings"><span class="dot" style="--c:var(--blue)"></span><div><b>entity.settings</b><span>The names and values of the settings players can change in the context menu of an S&amp;Logic part or one of the game's own entities. It has to be yours, as a setting can be a secret code</span></div></a><a class="row word" data-find="entity:getsetting the value of one of the settings of an entity you own " href="../f/entity.getSetting"><span class="dot" style="--c:var(--teal)"></span><div><b>entity:getSetting</b><span>The value of one of the settings of an entity you own</span></div></a><a class="row word" data-find="entity:npcgo makes an npc you own walk or run to a position " href="../f/entity.npcGo"><span class="dot" style="--c:var(--coral)"></span><div><b>entity:npcGo</b><span>Makes an NPC you own walk or run to a position</span></div></a><a class="row word" data-find="entity:npcface makes an npc you own keep looking at a position, until npcstop " href="../f/entity.npcFace"><span class="dot" style="--c:var(--coral)"></span><div><b>entity:npcFace</b><span>Makes an NPC you own keep looking at a position, until npcStop</span></div></a><a class="row word" data-find="entity:npcsay makes an npc you own say something. returns 0 when it can&#x27;t right now " href="../f/entity.npcSay"><span class="dot" style="--c:var(--coral)"></span><div><b>entity:npcSay</b><span>Makes an NPC you own say something. Returns 0 when it can't right now</span></div></a><a class="row word" data-find="entity:npcgive gives a weapon to an npc you own, by the path of its prefab " href="../f/entity.npcGive"><span class="dot" style="--c:var(--coral)"></span><div><b>entity:npcGive</b><span>Gives a weapon to an NPC you own, by the path of its prefab</span></div></a><a class="row word" data-find="entity:npcshoot makes an npc you own fire its weapon once. returns 1 when it did " href="../f/entity.npcShoot"><span class="dot" style="--c:var(--coral)"></span><div><b>entity:npcShoot</b><span>Makes an NPC you own fire its weapon once. Returns 1 when it did</span></div></a></div>
+<footer>S&amp;Logic is an addon for s&amp;box Sandbox. It's original work, inspired by Wiremod for Garry's Mod and not connected to it.</footer>
+</main>
+
+</div>
+</div>
+</body>
+</html>

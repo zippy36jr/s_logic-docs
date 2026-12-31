@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" data-root="../" data-page="f/list.notKinds">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>list:notKinds - S&amp;Logic Wiki</title>
+<meta name="description" content="The entities that aren&#x27;t of a kind: player, npc, prop, seat, weapon, logic, script, hologram">
+<meta property="og:site_name" content="S&amp;Logic Wiki"><meta property="og:title" content="list:notKinds"><meta property="og:description" content="The entities that aren&#x27;t of a kind: player, npc, prop, seat, weapon, logic, script, hologram"><meta property="og:image" content="https://slogic.dev/img/preview.jpg"><meta property="og:url" content="https://slogic.dev/f/list.notKinds">
+<link rel="canonical" href="https://slogic.dev/f/list.notKinds">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../site.css">
+<script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t } catch {}</script>
+<script src="../menu.js" defer></script>
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<aside class="side" id="side">
+<a class="brand" href="../"><img src="../icon.svg" alt="" width="34" height="34">S&amp;Logic Wiki</a>
+<div class="find" role="search"><input id="find" type="search" placeholder="press / to quick search" aria-label="Search the wiki" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found"></div>
+<div class="found" id="found" role="listbox" aria-label="Search results" hidden></div>
+<nav class="tree" id="tree" aria-label="All pages"><noscript><a href="../start">Getting started</a><a href="../script">S&amp;Script</a><a href="../functions">Functions</a><a href="../types">Types</a><a href="../events">Events</a><a href="../gadgets">Gadgets</a><a href="../chips">Logic chips</a></noscript></nav>
+</aside>
+<div class="body">
+<header class="top"><button class="icon" id="menu" type="button" aria-expanded="false" aria-controls="side">Menu</button><nav class="crumbs" aria-label="Where you are"><a href="../">Home</a><i>/</i><a href="../types">Types</a><i>/</i><a href="../f/type.list">list</a><i>/</i><b>list:notKinds</b></nav><button class="icon" id="theme" type="button">Light</button></header>
+<div class="wrap">
+<main id="main">
+<h1 class="name">list:notKinds</h1>
+<div class="sig"><a class="of" href="../f/type.list">list</a>:<b>notKinds</b>(<span class="arg">kind</span>: <a class="ty" href="../f/type.text">text</a>) <span class="gives">→ <a class="ty" href="../f/type.list">list</a></span></div><h2 id="description">Description</h2><p>The entities that aren't of a kind: player, npc, prop, seat, weapon, logic, script, hologram.</p>
+<h2 id="arguments">Arguments</h2><ol class="args"><li><span><a class="ty" href="../f/type.text">text</a></span> <b>kind</b></li></ol>
+<h2 id="returns">Returns</h2><p><a class="ty" href="../f/type.list">list</a></p>
+<h2 id="example">Example</h2><pre><button class="icon copy" type="button">Copy</button><code><span class="t-c">-- What&#x27;s nearby, apart from players and NPCs?</span>
+<span class="t-k">local</span> found = <span class="t-f">near</span>(me.pos, <span class="t-n">500</span>):<span class="t-f">notKinds</span>(<span class="t-s">&quot;player npc&quot;</span>)
+<span class="t-f">print</span>(<span class="t-s">&quot;{found.count} things nearby&quot;</span>)</code></pre>
+<h2 id="also">See also</h2><div class="rows"><a class="row word" data-find="list:mine the entities this chip is allowed to change " href="../f/list.mine"><span class="dot" style="--c:var(--teal)"></span><div><b>list:mine</b><span>The entities this chip is allowed to change</span></div></a><a class="row word" data-find="list:within the entities within a distance of a position " href="../f/list.within"><span class="dot" style="--c:var(--teal)"></span><div><b>list:within</b><span>The entities within a distance of a position</span></div></a><a class="row word" data-find="list:visiblefrom the entities with nothing between them and a position. checks up to 100 " href="../f/list.visibleFrom"><span class="dot" style="--c:var(--teal)"></span><div><b>list:visibleFrom</b><span>The entities with nothing between them and a position. Checks up to 100</span></div></a><a class="row word" data-find="list:without a copy of the list without one item, or without the items of another list " href="../f/list.without"><span class="dot" style="--c:var(--teal)"></span><div><b>list:without</b><span>A copy of the list without one item, or without the items of another list</span></div></a><a class="row word" data-find="list:notnamed the entities whose name doesn&#x27;t contain this text " href="../f/list.notNamed"><span class="dot" style="--c:var(--teal)"></span><div><b>list:notNamed</b><span>The entities whose name doesn't contain this text</span></div></a><a class="row word" data-find="list:withoutmodel the entities whose model path doesn&#x27;t contain this text " href="../f/list.withoutModel"><span class="dot" style="--c:var(--teal)"></span><div><b>list:withoutModel</b><span>The entities whose model path doesn't contain this text</span></div></a><a class="row word" data-find="list:notownedby the entities that aren&#x27;t owned by a player " href="../f/list.notOwnedBy"><span class="dot" style="--c:var(--teal)"></span><div><b>list:notOwnedBy</b><span>The entities that aren't owned by a player</span></div></a><a class="row word" data-find="list:beyond the entities farther than a distance from a position " href="../f/list.beyond"><span class="dot" style="--c:var(--teal)"></span><div><b>list:beyond</b><span>The entities farther than a distance from a position</span></div></a></div>
+<footer>S&amp;Logic is an addon for s&amp;box Sandbox. It's original work, inspired by Wiremod for Garry's Mod and not connected to it.</footer>
+</main>
+
+</div>
+</div>
+</body>
+</html>

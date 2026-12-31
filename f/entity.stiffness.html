@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" data-root="../" data-page="f/entity.stiffness">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>entity.stiffness - S&amp;Logic Wiki</title>
+<meta name="description" content="Sets the stiffness of the spring, from 0.1 to 30">
+<meta property="og:site_name" content="S&amp;Logic Wiki"><meta property="og:title" content="entity.stiffness"><meta property="og:description" content="Sets the stiffness of the spring, from 0.1 to 30"><meta property="og:image" content="https://slogic.dev/img/preview.jpg"><meta property="og:url" content="https://slogic.dev/f/entity.stiffness">
+<link rel="canonical" href="https://slogic.dev/f/entity.stiffness">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../site.css">
+<script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t } catch {}</script>
+<script src="../menu.js" defer></script>
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<aside class="side" id="side">
+<a class="brand" href="../"><img src="../icon.svg" alt="" width="34" height="34">S&amp;Logic Wiki</a>
+<div class="find" role="search"><input id="find" type="search" placeholder="press / to quick search" aria-label="Search the wiki" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found"></div>
+<div class="found" id="found" role="listbox" aria-label="Search results" hidden></div>
+<nav class="tree" id="tree" aria-label="All pages"><noscript><a href="../start">Getting started</a><a href="../script">S&amp;Script</a><a href="../functions">Functions</a><a href="../types">Types</a><a href="../events">Events</a><a href="../gadgets">Gadgets</a><a href="../chips">Logic chips</a></noscript></nav>
+</aside>
+<div class="body">
+<header class="top"><button class="icon" id="menu" type="button" aria-expanded="false" aria-controls="side">Menu</button><nav class="crumbs" aria-label="Where you are"><a href="../">Home</a><i>/</i><a href="../types">Types</a><i>/</i><a href="../f/type.entity">entity</a><i>/</i><b>entity.stiffness</b></nav><button class="icon" id="theme" type="button">Light</button></header>
+<div class="wrap">
+<main id="main">
+<h1 class="name">entity.stiffness</h1>
+<div class="sig">entity.stiffness = number</div><h2 id="description">Description</h2><p>Sets the stiffness of the spring, from 0.1 to 30.</p>
+<h2 id="example">Example</h2><pre><button class="icon copy" type="button">Copy</button><code><span class="t-k">in</span> Load
+
+<span class="t-c">-- A spring that gets stiffer under a heavy load</span>
+<span class="t-k">local</span> crate = <span class="t-f">spawnProp</span>(<span class="t-s">&quot;models/dev/box.vmdl&quot;</span>, myProp.pos - <span class="t-f">vec</span>(<span class="t-n">0</span>, <span class="t-n">0</span>, <span class="t-n">60</span>))
+<span class="t-k">local</span> coil = <span class="t-f">spring</span>(myProp, crate, <span class="t-f">vec</span>(<span class="t-n">0</span>), <span class="t-f">vec</span>(<span class="t-n">0</span>), <span class="t-n">60</span>, <span class="t-n">1</span>)
+<span class="t-k">on</span> input Load <span class="t-k">do</span>
+	coil.stiffness = <span class="t-n">2</span> + Load
+<span class="t-k">end</span></code></pre>
+<h2 id="also">See also</h2><div class="rows"><a class="row word" data-find="entity:addundo adds an entity you own to your undo list, so your undo key removes it " href="../f/entity.addUndo"><span class="dot" style="--c:var(--teal)"></span><div><b>entity:addUndo</b><span>Adds an entity you own to your undo list, so your undo key removes it</span></div></a><a class="row word" data-find="entity:jointlimits limits how far a joint can move: degrees for an axis or the swing of a ball socket, inches for a slider " href="../f/entity.jointLimits"><span class="dot" style="--c:var(--teal)"></span><div><b>entity:jointLimits</b><span>Limits how far a joint can move: degrees for an axis or the swing of a ball socket, inches for a slider</span></div></a><a class="row word" data-find="entity:jointtwist limits how far a ball socket can twist, in degrees " href="../f/entity.jointTwist"><span class="dot" style="--c:var(--teal)"></span><div><b>entity:jointTwist</b><span>Limits how far a ball socket can twist, in degrees</span></div></a><a class="row word" data-find="entity:ropelook changes how a rope, rod or spring looks: rope, cable, beam, electric, crackle, plasma " href="../f/entity.ropeLook"><span class="dot" style="--c:var(--teal)"></span><div><b>entity:ropeLook</b><span>Changes how a rope, rod or spring looks: rope, cable, beam, electric, crackle, plasma</span></div></a><a class="row word" data-find="entity.damping sets how quickly the spring stops bouncing, from 0 to 5 " href="../f/entity.damping"><span class="dot" style="--c:var(--blue)"></span><div><b>entity.damping</b><span>Sets how quickly the spring stops bouncing, from 0 to 5</span></div></a><a class="row word" data-find="entity.jointfriction sets how hard it is to move an axis, ball socket or slider " href="../f/entity.jointFriction"><span class="dot" style="--c:var(--blue)"></span><div><b>entity.jointFriction</b><span>Sets how hard it is to move an axis, ball socket or slider</span></div></a><a class="row word" data-find="entity.breaksat sets the force that breaks a joint. 0 never breaks " href="../f/entity.breaksAt"><span class="dot" style="--c:var(--blue)"></span><div><b>entity.breaksAt</b><span>Sets the force that breaks a joint. 0 never breaks</span></div></a></div>
+<footer>S&amp;Logic is an addon for s&amp;box Sandbox. It's original work, inspired by Wiremod for Garry's Mod and not connected to it.</footer>
+</main>
+
+</div>
+</div>
+</body>
+</html>

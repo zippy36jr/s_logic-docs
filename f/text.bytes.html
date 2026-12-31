@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" data-root="../" data-page="f/text.bytes">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>text.bytes - S&amp;Logic Wiki</title>
+<meta name="description" content="The bytes of the text in UTF-8, each from 0 to 255">
+<meta property="og:site_name" content="S&amp;Logic Wiki"><meta property="og:title" content="text.bytes"><meta property="og:description" content="The bytes of the text in UTF-8, each from 0 to 255"><meta property="og:image" content="https://slogic.dev/img/preview.jpg"><meta property="og:url" content="https://slogic.dev/f/text.bytes">
+<link rel="canonical" href="https://slogic.dev/f/text.bytes">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../site.css">
+<script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t } catch {}</script>
+<script src="../menu.js" defer></script>
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<aside class="side" id="side">
+<a class="brand" href="../"><img src="../icon.svg" alt="" width="34" height="34">S&amp;Logic Wiki</a>
+<div class="find" role="search"><input id="find" type="search" placeholder="press / to quick search" aria-label="Search the wiki" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found"></div>
+<div class="found" id="found" role="listbox" aria-label="Search results" hidden></div>
+<nav class="tree" id="tree" aria-label="All pages"><noscript><a href="../start">Getting started</a><a href="../script">S&amp;Script</a><a href="../functions">Functions</a><a href="../types">Types</a><a href="../events">Events</a><a href="../gadgets">Gadgets</a><a href="../chips">Logic chips</a></noscript></nav>
+</aside>
+<div class="body">
+<header class="top"><button class="icon" id="menu" type="button" aria-expanded="false" aria-controls="side">Menu</button><nav class="crumbs" aria-label="Where you are"><a href="../">Home</a><i>/</i><a href="../types">Types</a><i>/</i><a href="../f/type.text">text</a><i>/</i><b>text.bytes</b></nav><button class="icon" id="theme" type="button">Light</button></header>
+<div class="wrap">
+<main id="main">
+<h1 class="name">text.bytes</h1>
+<div class="sig"><a class="of" href="../f/type.text">text</a>.<b>bytes</b> <span class="gives">→ <a class="ty" href="../f/type.list">list</a></span></div><h2 id="description">Description</h2><p>The bytes of the text in UTF-8, each from 0 to 255.</p>
+<h2 id="example">Example</h2><pre><button class="icon copy" type="button">Copy</button><code><span class="t-c">-- The é takes two bytes</span>
+<span class="t-k">local</span> word = <span class="t-s">&quot;café&quot;</span>
+<span class="t-f">print</span>(word.bytes)
+<span class="t-f">print</span>(<span class="t-s">&quot;{word.length} characters, {#word.bytes} bytes&quot;</span>)</code></pre><p class="outs">Output</p><pre class="shown"><code>{99, 97, 102, 195, 169}
+4 characters, 5 bytes</code></pre>
+<h2 id="also">See also</h2><div class="rows"><a class="row word" data-find="text:insert inserts a piece at a position " href="../f/text.insert"><span class="dot" style="--c:var(--teal)"></span><div><b>text:insert</b><span>Inserts a piece at a position</span></div></a><a class="row word" data-find="text:code the character code at a position, the first by default " href="../f/text.code"><span class="dot" style="--c:var(--teal)"></span><div><b>text:code</b><span>The character code at a position, the first by default</span></div></a><a class="row word" data-find="text:slice part of the text, from one position to another. -1 is the last character sub" href="../f/text.slice"><span class="dot" style="--c:var(--teal)"></span><div><b>text:slice</b><span>Part of the text, from one position to another. -1 is the last character</span></div></a><a class="row word" data-find="text.codes the unicode number of every character. an emoji counts as one " href="../f/text.codes"><span class="dot" style="--c:var(--blue)"></span><div><b>text.codes</b><span>The Unicode number of every character. An emoji counts as one</span></div></a></div>
+<footer>S&amp;Logic is an addon for s&amp;box Sandbox. It's original work, inspired by Wiremod for Garry's Mod and not connected to it.</footer>
+</main>
+
+</div>
+</div>
+</body>
+</html>

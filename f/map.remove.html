@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" data-root="../" data-page="f/map.remove">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>map:remove - S&amp;Logic Wiki</title>
+<meta name="description" content="Removes a key and returns its value">
+<meta property="og:site_name" content="S&amp;Logic Wiki"><meta property="og:title" content="map:remove"><meta property="og:description" content="Removes a key and returns its value"><meta property="og:image" content="https://slogic.dev/img/preview.jpg"><meta property="og:url" content="https://slogic.dev/f/map.remove">
+<link rel="canonical" href="https://slogic.dev/f/map.remove">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../site.css">
+<script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t } catch {}</script>
+<script src="../menu.js" defer></script>
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<aside class="side" id="side">
+<a class="brand" href="../"><img src="../icon.svg" alt="" width="34" height="34">S&amp;Logic Wiki</a>
+<div class="find" role="search"><input id="find" type="search" placeholder="press / to quick search" aria-label="Search the wiki" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found"></div>
+<div class="found" id="found" role="listbox" aria-label="Search results" hidden></div>
+<nav class="tree" id="tree" aria-label="All pages"><noscript><a href="../start">Getting started</a><a href="../script">S&amp;Script</a><a href="../functions">Functions</a><a href="../types">Types</a><a href="../events">Events</a><a href="../gadgets">Gadgets</a><a href="../chips">Logic chips</a></noscript></nav>
+</aside>
+<div class="body">
+<header class="top"><button class="icon" id="menu" type="button" aria-expanded="false" aria-controls="side">Menu</button><nav class="crumbs" aria-label="Where you are"><a href="../">Home</a><i>/</i><a href="../types">Types</a><i>/</i><a href="../f/type.map">map</a><i>/</i><b>map:remove</b></nav><button class="icon" id="theme" type="button">Light</button></header>
+<div class="wrap">
+<main id="main">
+<h1 class="name">map:remove</h1>
+<div class="sig"><a class="of" href="../f/type.map">map</a>:<b>remove</b>(<span class="arg">key</span>: <span class="ty">any</span>) <span class="gives">→ <span class="ty">any</span></span></div><h2 id="description">Description</h2><p>Removes a key and returns its value.</p>
+<h2 id="arguments">Arguments</h2><ol class="args"><li><span><span class="ty">any</span></span> <b>key</b></li></ol>
+<h2 id="returns">Returns</h2><p><span class="ty">any</span></p>
+<h2 id="example">Example</h2><pre><button class="icon copy" type="button">Copy</button><code><span class="t-k">local</span> scores = {Alex = <span class="t-n">12</span>, Sam = <span class="t-n">31</span>}
+<span class="t-k">local</span> had = scores:<span class="t-f">remove</span>(<span class="t-s">&quot;Alex&quot;</span>)
+<span class="t-f">print</span>(<span class="t-s">&quot;Alex left with {had} points&quot;</span>)
+<span class="t-f">print</span>(scores)</code></pre><p class="outs">Output</p><pre class="shown"><code>Alex left with 12 points
+{Sam = 31}</code></pre>
+<p class="meta">In Expression 2: <code>unset</code>, <code>pop</code>, <code>popNumber</code>, <code>popString</code>, <code>popTable</code>, <code>popArray</code>, <code>popEntity</code>, <code>popVector</code></p>
+<h2 id="also">See also</h2><div class="rows"><a class="row word" data-find="map.values a list of all values toarray" href="../f/map.values"><span class="dot" style="--c:var(--blue)"></span><div><b>map.values</b><span>A list of all values</span></div></a><a class="row word" data-find="map:has 1 when the map contains the key exists" href="../f/map.has"><span class="dot" style="--c:var(--teal)"></span><div><b>map:has</b><span>1 when the map contains the key</span></div></a><a class="row word" data-find="map:get the value of a key, or the other value when the key doesn&#x27;t exist " href="../f/map.get"><span class="dot" style="--c:var(--teal)"></span><div><b>map:get</b><span>The value of a key, or the other value when the key doesn't exist</span></div></a><a class="row word" data-find="map:set sets the value of a key " href="../f/map.set"><span class="dot" style="--c:var(--teal)"></span><div><b>map:set</b><span>Sets the value of a key</span></div></a><a class="row word" data-find="map:clear removes all entries " href="../f/map.clear"><span class="dot" style="--c:var(--teal)"></span><div><b>map:clear</b><span>Removes all entries</span></div></a><a class="row word" data-find="map:find the key of a value " href="../f/map.find"><span class="dot" style="--c:var(--teal)"></span><div><b>map:find</b><span>The key of a value</span></div></a><a class="row word" data-find="map:copy a copy of the map " href="../f/map.copy"><span class="dot" style="--c:var(--teal)"></span><div><b>map:copy</b><span>A copy of the map</span></div></a><a class="row word" data-find="map:deepcopy a copy of the map, including the lists and maps inside it clone" href="../f/map.deepCopy"><span class="dot" style="--c:var(--teal)"></span><div><b>map:deepCopy</b><span>A copy of the map, including the lists and maps inside it</span></div></a></div>
+<footer>S&amp;Logic is an addon for s&amp;box Sandbox. It's original work, inspired by Wiremod for Garry's Mod and not connected to it.</footer>
+</main>
+
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" data-root="../" data-page="f/notice">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>notice - S&amp;Logic Wiki</title>
+<meta name="description" content="Shows a notification on your screen">
+<meta property="og:site_name" content="S&amp;Logic Wiki"><meta property="og:title" content="notice"><meta property="og:description" content="Shows a notification on your screen"><meta property="og:image" content="https://slogic.dev/img/preview.jpg"><meta property="og:url" content="https://slogic.dev/f/notice">
+<link rel="canonical" href="https://slogic.dev/f/notice">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../site.css">
+<script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t } catch {}</script>
+<script src="../menu.js" defer></script>
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<aside class="side" id="side">
+<a class="brand" href="../"><img src="../icon.svg" alt="" width="34" height="34">S&amp;Logic Wiki</a>
+<div class="find" role="search"><input id="find" type="search" placeholder="press / to quick search" aria-label="Search the wiki" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found"></div>
+<div class="found" id="found" role="listbox" aria-label="Search results" hidden></div>
+<nav class="tree" id="tree" aria-label="All pages"><noscript><a href="../start">Getting started</a><a href="../script">S&amp;Script</a><a href="../functions">Functions</a><a href="../types">Types</a><a href="../events">Events</a><a href="../gadgets">Gadgets</a><a href="../chips">Logic chips</a></noscript></nav>
+</aside>
+<div class="body">
+<header class="top"><button class="icon" id="menu" type="button" aria-expanded="false" aria-controls="side">Menu</button><nav class="crumbs" aria-label="Where you are"><a href="../">Home</a><i>/</i><a href="../functions">Functions</a><i>/</i><a href="../f/group.this-chip">This chip</a><i>/</i><b>notice</b></nav><button class="icon" id="theme" type="button">Light</button></header>
+<div class="wrap">
+<main id="main">
+<h1 class="name">notice</h1>
+<div class="sig"><b>notice</b>(<span class="arg">text</span>: <a class="ty" href="../f/type.text">text</a>, <span class="arg">seconds?</span>: <a class="ty" href="../f/type.number">number</a>)</div><h2 id="description">Description</h2><p>Shows a notification on your screen.</p>
+<h2 id="arguments">Arguments</h2><ol class="args"><li><span><a class="ty" href="../f/type.text">text</a></span> <b>text</b></li><li><span><a class="ty" href="../f/type.number">number</a></span> <b>seconds</b><i>optional</i></li></ol>
+<h2 id="example">Example</h2><pre><button class="icon copy" type="button">Copy</button><code><span class="t-k">on</span> <span class="t-k">use</span>(who) <span class="t-k">do</span>
+	<span class="t-f">notice</span>(<span class="t-s">&quot;{who.name} is at the door&quot;</span>, <span class="t-n">5</span>)
+<span class="t-k">end</span></code></pre>
+<p class="meta">In Expression 2: <code>hint</code></p>
+<h2 id="also">See also</h2><div class="rows"><a class="row word" data-find="print prints a line on your own screen " href="../f/print"><span class="dot" style="--c:var(--violet)"></span><div><b>print</b><span>Prints a line on your own screen</span></div></a><a class="row word" data-find="printcolor prints a line in colours. each colour applies to the values after it: `printcolor(color(255, 80, 80), &quot;hot &quot;, color(255, 255, 255), 95)` printcolorc" href="../f/printColor"><span class="dot" style="--c:var(--violet)"></span><div><b>printColor</b><span>Prints a line in colours. Each colour applies to the values after it: <code>printColor(color(255, 80, 80), &quot;Hot &quot;, color(255, 255, 255), 95)</code></span></div></a><a class="row word" data-find="me this chip entity" href="../f/me"><span class="dot" style="--c:var(--violet)"></span><div><b>me</b><span>This chip</span></div></a><a class="row word" data-find="owner the player who owns this chip " href="../f/owner"><span class="dot" style="--c:var(--violet)"></span><div><b>owner</b><span>The player who owns this chip</span></div></a><a class="row word" data-find="myprop the entity this chip is attached to isweldedto" href="../f/myProp"><span class="dot" style="--c:var(--violet)"></span><div><b>myProp</b><span>The entity this chip is attached to</span></div></a><a class="row word" data-find="chipname the name of this chip " href="../f/chipName"><span class="dot" style="--c:var(--violet)"></span><div><b>chipName</b><span>The name of this chip</span></div></a></div>
+<footer>S&amp;Logic is an addon for s&amp;box Sandbox. It's original work, inspired by Wiremod for Garry's Mod and not connected to it.</footer>
+</main>
+
+</div>
+</div>
+</body>
+</html>

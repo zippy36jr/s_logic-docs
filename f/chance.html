@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" data-root="../" data-page="f/chance">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>chance - S&amp;Logic Wiki</title>
+<meta name="description" content="1 with this percentage of chance, otherwise 0">
+<meta property="og:site_name" content="S&amp;Logic Wiki"><meta property="og:title" content="chance"><meta property="og:description" content="1 with this percentage of chance, otherwise 0"><meta property="og:image" content="https://slogic.dev/img/preview.jpg"><meta property="og:url" content="https://slogic.dev/f/chance">
+<link rel="canonical" href="https://slogic.dev/f/chance">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../site.css">
+<script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t } catch {}</script>
+<script src="../menu.js" defer></script>
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<aside class="side" id="side">
+<a class="brand" href="../"><img src="../icon.svg" alt="" width="34" height="34">S&amp;Logic Wiki</a>
+<div class="find" role="search"><input id="find" type="search" placeholder="press / to quick search" aria-label="Search the wiki" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="found"></div>
+<div class="found" id="found" role="listbox" aria-label="Search results" hidden></div>
+<nav class="tree" id="tree" aria-label="All pages"><noscript><a href="../start">Getting started</a><a href="../script">S&amp;Script</a><a href="../functions">Functions</a><a href="../types">Types</a><a href="../events">Events</a><a href="../gadgets">Gadgets</a><a href="../chips">Logic chips</a></noscript></nav>
+</aside>
+<div class="body">
+<header class="top"><button class="icon" id="menu" type="button" aria-expanded="false" aria-controls="side">Menu</button><nav class="crumbs" aria-label="Where you are"><a href="../">Home</a><i>/</i><a href="../functions">Functions</a><i>/</i><a href="../f/group.chance">Chance</a><i>/</i><b>chance</b></nav><button class="icon" id="theme" type="button">Light</button></header>
+<div class="wrap">
+<main id="main">
+<h1 class="name">chance</h1>
+<div class="sig"><b>chance</b>(<span class="arg">percent</span>: <a class="ty" href="../f/type.number">number</a>) <span class="gives">→ <a class="ty" href="../f/type.number">number</a></span></div><h2 id="description">Description</h2><p>1 with this percentage of chance, otherwise 0.</p>
+<h2 id="arguments">Arguments</h2><ol class="args"><li><span><a class="ty" href="../f/type.number">number</a></span> <b>percent</b></li></ol>
+<h2 id="returns">Returns</h2><p><a class="ty" href="../f/type.number">number</a></p>
+<h2 id="example">Example</h2><pre><button class="icon copy" type="button">Copy</button><code><span class="t-c">-- One in four boxes has a prize</span>
+<span class="t-k">local</span> boxes = <span class="t-s">&quot;&quot;</span>
+<span class="t-k">for</span> i = <span class="t-n">1</span>, <span class="t-n">30</span> <span class="t-k">do</span>
+	boxes = boxes .. (<span class="t-f">chance</span>(<span class="t-n">25</span>) <span class="t-k">and</span> <span class="t-s">&quot;$&quot;</span> <span class="t-k">or</span> <span class="t-s">&quot;.&quot;</span>)
+<span class="t-k">end</span>
+<span class="t-f">print</span>(boxes)</code></pre>
+<h2 id="also">See also</h2><div class="rows"><a class="row word" data-find="random a random number from 0 to 1 " href="../f/random"><span class="dot" style="--c:var(--violet)"></span><div><b>random</b><span>A random number from 0 to 1</span></div></a><a class="row word" data-find="randint a random whole number from 1 to high " href="../f/randint"><span class="dot" style="--c:var(--violet)"></span><div><b>randint</b><span>A random whole number from 1 to high</span></div></a><a class="row word" data-find="randvec a random direction with a length of 1 " href="../f/randvec"><span class="dot" style="--c:var(--violet)"></span><div><b>randvec</b><span>A random direction with a length of 1</span></div></a><a class="row word" data-find="randvec2 a random 2d direction with a length of 1 " href="../f/randvec2"><span class="dot" style="--c:var(--violet)"></span><div><b>randvec2</b><span>A random 2D direction with a length of 1</span></div></a><a class="row word" data-find="randangle a random angle " href="../f/randangle"><span class="dot" style="--c:var(--violet)"></span><div><b>randangle</b><span>A random angle</span></div></a><a class="row word" data-find="randcolor a random bright colour " href="../f/randcolor"><span class="dot" style="--c:var(--violet)"></span><div><b>randcolor</b><span>A random bright colour</span></div></a></div>
+<footer>S&amp;Logic is an addon for s&amp;box Sandbox. It's original work, inspired by Wiremod for Garry's Mod and not connected to it.</footer>
+</main>
+
+</div>
+</div>
+</body>
+</html>
